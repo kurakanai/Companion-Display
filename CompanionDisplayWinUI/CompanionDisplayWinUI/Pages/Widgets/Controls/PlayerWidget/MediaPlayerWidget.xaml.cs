@@ -21,7 +21,6 @@ namespace CompanionDisplayWinUI
     public sealed partial class MediaPlayerWidget : Page
     {
         public double VolumeCur;
-        private SongObject songObject = MusicAPI.currentSong;
         private bool ManualScrolling = false;
         public MediaPlayerWidget()
         {
@@ -29,23 +28,22 @@ namespace CompanionDisplayWinUI
         }
         private void ChangeSong()
         {
-            songObject = MusicAPI.currentSong;
             DispatcherQueue.TryEnqueue(() =>
             {
                 LyricsList.Children.Clear();
                 try
                 {
-                    if(songObject.lyricsType == 2)
+                    if(MusicAPI.currentSong.lyricsType == 2)
                     {
-                        for (int i = 0; i < songObject.timedLyricsText.Length; i++)
+                        for (int i = 0; i < MusicAPI.currentSong.timedLyricsText.Length; i++)
                         {
                             TextBlock textBlock = new()
                             {
-                                Text = songObject.timedLyricsText[i]
+                                Text = MusicAPI.currentSong.timedLyricsText[i]
                             };
                             try
                             {
-                                textBlock.Tag = songObject.timedLyricsTimestamps[i];
+                                textBlock.Tag = MusicAPI.currentSong.timedLyricsTimestamps[i];
                                 textBlock.Tapped += GoToLyric;
                             }
                             catch
@@ -60,11 +58,11 @@ namespace CompanionDisplayWinUI
                         }
                         LyricsList.Children[0].StartBringIntoView();
                     }
-                    else if(songObject.lyricsType == 1)
+                    else if(MusicAPI.currentSong.lyricsType == 1)
                     {
                         TextBlock textBlock = new()
                         {
-                            Text = songObject.nonTimedLyrics,
+                            Text = MusicAPI.currentSong.nonTimedLyrics,
                             FontSize = 28,
                             TextWrapping = TextWrapping.WrapWholeWords
                         };
@@ -195,7 +193,7 @@ namespace CompanionDisplayWinUI
         {
             double containerWidth = SongStack.ActualWidth;
             double textWidth = target.ActualWidth;
-            double maxOffset = textWidth - containerWidth;
+            double maxOffset = textWidth - containerWidth ;
             Storyboard sb0 = target.Tag as Storyboard;
             if(sb0 == null)
             {
@@ -216,7 +214,7 @@ namespace CompanionDisplayWinUI
                 sb0.Begin();
             }
             DoubleAnimation doubleAnimation = sb0.Children[0] as DoubleAnimation;
-            if (textWidth > 460)
+            if (textWidth > 360)
             {
                 doubleAnimation.To = -maxOffset;
                 sb0.Begin();
@@ -387,8 +385,8 @@ namespace CompanionDisplayWinUI
             {
                 try
                 {
-                    SongTitle.Text = songObject.title;
-                    AlbumName.Text = songObject.album;
+                    SongTitle.Text = MusicAPI.currentSong.title;
+                    AlbumName.Text = MusicAPI.currentSong.album;
                     SongInfo.Text = MusicAPI.BuildDetails();
                 }
                 catch { }
@@ -396,7 +394,10 @@ namespace CompanionDisplayWinUI
         }
         private void UpdateCover()
         {
-            AlbumCoverImg.Source = songObject.albumCover;
+            if(MusicAPI.currentSong.albumCover != null){
+                AlbumCoverImg.Source = MusicAPI.currentSong.albumCover;
+                AlbumCoverImgFg.Source = MusicAPI.currentSong.albumCover;
+            }
         }
         private void TimingUpdate()
         {

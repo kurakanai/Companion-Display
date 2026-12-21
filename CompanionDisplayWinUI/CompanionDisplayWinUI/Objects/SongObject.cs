@@ -1,5 +1,6 @@
 ﻿using CompanionDisplayWinUI.API;
 using CompanionDisplayWinUI.ClassImplementations;
+using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Media;
 using Microsoft.UI.Xaml.Media.Imaging;
 using System;
@@ -28,7 +29,10 @@ namespace CompanionDisplayWinUI.Objects
                 album = internalAudioProperties.AlbumTitle;
                 SetAlbumCover("");
             }
-            catch { }
+            catch (Exception e)
+            {
+
+            }
         }
         public void SetReleaseDate(string releaseDate)
         {
@@ -42,22 +46,13 @@ namespace CompanionDisplayWinUI.Objects
         {
             CommonlyAccessedInstances.mainDispatcher.TryEnqueue(() =>
             {
+                albumCover = Helper.GetThumbnail(MusicAPI.sessionMediaProperties.Thumbnail);
                 if (albumCoverUrl != "")
                 {
                     this.albumCoverUrl = albumCoverUrl;
                     hasAlbumUrl = true;
                 }
-                if (albumCover == null)
-                {
-                    if(albumCoverUrl != ""){
-                        albumCover = new BitmapImage(new Uri(albumCoverUrl));
-                    }
-                    else
-                    {
-                        albumCover = Helper.GetThumbnail(MusicAPI.sessionMediaProperties.Thumbnail);
-                    }
-                    MusicAPI.SongCoverChanged();
-                    }
+                MusicAPI.SongCoverChanged();
             });
         }
         public bool CheckIfSame(SongObject other)

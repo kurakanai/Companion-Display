@@ -145,7 +145,9 @@ namespace CompanionDisplayWinUI
             {
                 try
                 {
-                    BackgroundImage.Source = MusicAPI.currentSong.albumCover;
+                    if(MusicAPI.currentSong.albumCover != null){
+                        BackgroundImage.Source = MusicAPI.currentSong.albumCover;
+                    }
                 }
                 catch { }
             });

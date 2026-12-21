@@ -1,20 +1,24 @@
 ﻿using CompanionDisplayWinUI.API.PerformanceHelpers;
 using CompanionDisplayWinUI.ClassImplementations;
 using CompanionDisplayWinUI.Objects;
+using Microsoft.UI.Xaml;
 using Newtonsoft.Json.Linq;
 using System;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Net.Http;
+using System.Runtime.InteropServices.WindowsRuntime;
 using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Timers;
 using System.Web;
 using Windows.Media.Control;
+using Windows.Storage.Streams;
 
 namespace CompanionDisplayWinUI.API
 {
@@ -108,28 +112,136 @@ namespace CompanionDisplayWinUI.API
         private static async void UpdateInfo(GlobalSystemMediaTransportControlsSession sender, MediaPropertiesChangedEventArgs args)
         {
             if (sender == null) return;
+
             await semaphore.WaitAsync();
             try
             {
-                var mediaProps = await sender.TryGetMediaPropertiesAsync();
+                var mediaProps = await TryGetMediaPropertiesWithThumbnailRetryAsync(sender);
                 if (mediaProps == null) return;
+
                 sessionMediaProperties = mediaProps;
-                string newTitle = mediaProps.Title;
-                string newAlbum = mediaProps.AlbumTitle;
-                if (currentSong == null || !currentSong.CheckIfSameSimple(newTitle, newAlbum))
+
+                string newTitle = mediaProps.Title ?? string.Empty;
+                string newAlbum = mediaProps.AlbumTitle ?? string.Empty;
+                string newArtist = mediaProps.Artist ?? string.Empty;
+
+                bool isNewSong = currentSong == null || !currentSong.CheckIfSameSimple(newTitle, newAlbum);
+                if (isNewSong)
                 {
                     currentSong = new SongObject();
                     ActuallyUpdateTiming();
                 }
+
+                // Materialize thumbnail before SongChanged() if present; otherwise fall back to cache
+                var cover = await TryReadCoverAsync(mediaProps.Thumbnail)
+                            ?? GetCachedCover(newArtist, newAlbum, newTitle);
+                if (cover != null)
+                {
+                    CacheCover(newArtist, newAlbum, newTitle, cover);
+                }
+
                 SetLyrics(-1, string.Empty);
-                await Task.WhenAll(TaskAPI.IgnoreExceptionsAsync(RequestSongID()), TaskAPI.IgnoreExceptionsAsync(GetLyrics()));
+                await Task.WhenAll(
+                    TaskAPI.IgnoreExceptionsAsync(RequestSongID()),
+                    TaskAPI.IgnoreExceptionsAsync(GetLyrics())
+                );
+
+                await Task.Delay(500);
+                SongChanged();
             }
-            catch{}
+            catch { }
             finally
             {
-                SongChanged();
                 semaphore.Release();
             }
+        }
+        private static readonly ConcurrentDictionary<string, byte[]> CoverCache = new();
+        private const int MaxCachedCovers = 256;
+
+        private static string BuildCoverKey(string artist, string album, string title)
+        {
+            string trackPart = string.IsNullOrWhiteSpace(album) ? title : string.Empty;
+            return $"{artist}|{album}|{trackPart}";
+        }
+        private static byte[]? GetCachedCover(string artist, string album, string title) =>
+            CoverCache.TryGetValue(BuildCoverKey(artist, album, title), out var bytes) ? bytes : null;
+
+        private static void CacheCover(string artist, string album, string title, byte[] bytes)
+        {
+            if (bytes.Length == 0) return;
+
+            if (CoverCache.Count >= MaxCachedCovers)
+            {
+                // Simple eviction to keep memory bounded; swap for MemoryCache if you need LRU/TTL
+                var oldestKey = CoverCache.Keys.FirstOrDefault();
+                if (oldestKey != null) CoverCache.TryRemove(oldestKey, out _);
+            }
+
+            CoverCache[BuildCoverKey(artist, album, title)] = bytes;
+        }
+
+        private static async Task<byte[]?> TryReadCoverAsync(IRandomAccessStreamReference? thumbnail)
+        {
+            if (thumbnail == null) return null;
+
+            try
+            {
+                using IRandomAccessStreamWithContentType stream = await thumbnail.OpenReadAsync();
+                if (stream == null || stream.Size == 0 || stream.Size > int.MaxValue)
+                    return null;
+
+                using var inputStream = stream.GetInputStreamAt(0);
+                using var memoryStream = new MemoryStream((int)stream.Size);
+
+                var buffer = new Windows.Storage.Streams.Buffer(64 * 1024);
+                while (true)
+                {
+                    await inputStream.ReadAsync(buffer, buffer.Capacity, InputStreamOptions.None);
+                    if (buffer.Length == 0) break;
+
+                    byte[] chunk = buffer.ToArray();
+                    memoryStream.Write(chunk, 0, chunk.Length);
+                }
+
+                return memoryStream.ToArray();
+            }
+            catch
+            {
+                return null;
+            }
+        }
+        private static async Task<GlobalSystemMediaTransportControlsSessionMediaProperties?>
+            TryGetMediaPropertiesWithThumbnailRetryAsync(GlobalSystemMediaTransportControlsSession sender)
+        {
+            var props = await sender.TryGetMediaPropertiesAsync();
+            if (props == null) return null;
+
+            string initialTitle = props.Title ?? string.Empty;
+            string initialAlbum = props.AlbumTitle ?? string.Empty;
+
+            // Short re-polls only while the session is still on the same track
+            int[] delaysMs = { 250, 500, 1000 };
+            foreach (int delay in delaysMs)
+            {
+                if (props.Thumbnail != null)
+                    return props;
+
+                await Task.Delay(delay);
+
+                var refreshed = await sender.TryGetMediaPropertiesAsync();
+                if (refreshed == null) break;
+
+                if ((refreshed.Title ?? string.Empty) != initialTitle ||
+                    (refreshed.AlbumTitle ?? string.Empty) != initialAlbum)
+                {
+                    // Track moved on; let the newer event handle it
+                    return refreshed;
+                }
+
+                props = refreshed;
+            }
+
+            return props;
         }
         private static void UpdateTiming(GlobalSystemMediaTransportControlsSession sender, TimelinePropertiesChangedEventArgs args)
         {

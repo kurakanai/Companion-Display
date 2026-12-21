@@ -21,7 +21,8 @@ namespace CompanionDisplayWinUI.ClassImplementations
             maskBrush.StartPoint = new System.Numerics.Vector2(0, 0);
             maskBrush.EndPoint = new System.Numerics.Vector2(1, 0);
             maskBrush.ColorStops.Add(compositor.CreateColorGradientStop(0.0f, Microsoft.UI.Colors.Transparent));
-            maskBrush.ColorStops.Add(compositor.CreateColorGradientStop(0.02f, Microsoft.UI.Colors.White));
+            maskBrush.ColorStops.Add(compositor.CreateColorGradientStop(0.23f, Microsoft.UI.Colors.Transparent));
+            maskBrush.ColorStops.Add(compositor.CreateColorGradientStop(0.25f, Microsoft.UI.Colors.White));
             maskBrush.ColorStops.Add(compositor.CreateColorGradientStop(0.98f, Microsoft.UI.Colors.White));
             maskBrush.ColorStops.Add(compositor.CreateColorGradientStop(1.0f, Microsoft.UI.Colors.Transparent));
             var contentVisual = ElementCompositionPreview.GetElementVisual(content);

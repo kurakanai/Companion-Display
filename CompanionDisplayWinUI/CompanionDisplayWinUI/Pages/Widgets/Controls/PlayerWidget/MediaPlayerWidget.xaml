@@ -17,8 +17,18 @@
         <Rectangle Fill="{ThemeResource CustomAcrylicInAppLuminosityAlwaysTransparent}" Grid.RowSpan="2"/>
         <FlipView x:Name="FlipViewItem" Grid.RowSpan="2" Background="Transparent"  >
             <Grid>
+                <Grid CornerRadius="8" Margin="15,15,0,0" Width="100" Height="100" HorizontalAlignment="Left" VerticalAlignment="Top" >
+                    <Image Name="AlbumCoverImgFg" Stretch="UniformToFill"/>
+                </Grid>
+                <Canvas Height="{Binding ElementName=SongLyrics, Path=ActualHeight}">
+                    <TextBlock x:Name="SongLyrics" Style="{StaticResource CompanionDisplayMediaLyrics}" Width="480" Margin="15,-10,0,0">
+                        <TextBlock.RenderTransform>
+                            <TranslateTransform x:Name="LyricsTransform"/>
+                        </TextBlock.RenderTransform>
+                    </TextBlock>
+                </Canvas>
                 <Grid Opacity="0" Loaded="SongStack_Loaded">
-                    <StackPanel Name="SongStack" Margin="10,10,10,0">
+                    <StackPanel Name="SongStack" Margin="125,10,10,0">
                         <Canvas Height="{Binding ElementName=SongTitle, Path=ActualHeight}">
                             <TextBlock x:Name="SongTitle" Style="{StaticResource CompanionDisplayMediaTitle}" SizeChanged="SongProgressBar_SizeChanged">
                                 <TextBlock.RenderTransform>
@@ -37,13 +47,6 @@
                             <TextBlock x:Name="AlbumName" Style="{StaticResource CompanionDisplayMediaSubtext}" SizeChanged="SongProgressBar_SizeChanged">
                                 <TextBlock.RenderTransform>
                                     <TranslateTransform x:Name="AlbumTransform"/>
-                                </TextBlock.RenderTransform>
-                            </TextBlock>
-                        </Canvas>
-                        <Canvas Height="{Binding ElementName=SongLyrics, Path=ActualHeight}">
-                            <TextBlock x:Name="SongLyrics" Style="{StaticResource CompanionDisplayMediaLyrics}" Width="480">
-                                <TextBlock.RenderTransform>
-                                    <TranslateTransform x:Name="LyricsTransform"/>
                                 </TextBlock.RenderTransform>
                             </TextBlock>
                         </Canvas>
