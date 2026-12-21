@@ -132,7 +132,6 @@ namespace CompanionDisplayWinUI.API
                     ActuallyUpdateTiming();
                 }
 
-                // Materialize thumbnail before SongChanged() if present; otherwise fall back to cache
                 var cover = await TryReadCoverAsync(mediaProps.Thumbnail)
                             ?? GetCachedCover(newArtist, newAlbum, newTitle);
                 if (cover != null)

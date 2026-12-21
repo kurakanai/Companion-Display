@@ -8,8 +8,8 @@
     </Style>
 
     <Style x:Key="CompanionDisplayImageLyricsView" TargetType="Image">
-        <Setter Property="Width" Value="50"/>
-        <Setter Property="Height" Value="50"/>
+        <Setter Property="Width" Value="40"/>
+        <Setter Property="Height" Value="40"/>
     </Style>
 
     <Style x:Key="CompanionDisplayBackgroundImage" TargetType="Image">

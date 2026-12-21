@@ -16,44 +16,50 @@
         </Grid.RowDefinitions>
         <Image Name="BackgroundImage" ImageOpened="BackgroundImage_ImageOpened" Grid.RowSpan="3" Style="{StaticResource CompanionDisplayBackgroundImage}"/>
         <Rectangle Name="ImageOptionalBlur" Style="{StaticResource CompanionDisplayImageOptionalBlurRectangleFullScreen}" Grid.RowSpan="3"/>
-        <ScrollViewer Style="{StaticResource CompanionDisplayDefaultScrollViewerBase}" Margin="20,0,20,-8" Grid.Row="0" Grid.RowSpan="1">
-            <StackPanel x:Name="LyricsList" Padding="0,40,0,20">
+        <ScrollViewer Style="{StaticResource CompanionDisplayDefaultScrollViewerBase}" Margin="20,0,0,0" Grid.Row="0" Grid.RowSpan="2">
+            <StackPanel x:Name="LyricsList" Padding="0,40,0,90">
             </StackPanel>
         </ScrollViewer>
 
-        <Rectangle Margin="20,-35,20,20" Style="{StaticResource CompanionDisplayImageOptionalBlurRectangleLyricsView}" Grid.RowSpan="3" Grid.Row="1" />
-        <Grid Margin="85,40,85,0" Grid.Row="2" PointerCaptureLost="Grid_PointerCaptureLost" PointerReleased="Grid_PointerCaptureLost" Style="{StaticResource CompanionDisplayGridTop}">
-            <Slider Name="SongProgressBar" ManipulationStarted="SongProgressBar_ManipulationStarted" ManipulationCompleted="Grid_ManipulationCompleted" Tapped="SongProgressBar_Tapped" Style="{StaticResource CompanionDisplaySliderMedia}"/>
-        </Grid>
-        <Grid Margin="40,8,0,0" Grid.Row="2" Height="36">
-            <TextBlock x:Name="CurrentTime" Style="{StaticResource CompanionDisplayTimeStampCenter}"/>
-        </Grid>
-        <Grid Margin="0,8,40,0" Height="36" Style="{StaticResource CompanionDisplayGridRight}" Grid.Row="2">
-            <TextBlock x:Name="EndTime" Style="{StaticResource CompanionDisplayTimeStampCenter}"/>
-        </Grid>
-        <StackPanel Margin="0,-90,30,0" Style="{StaticResource CompanionDisplayStackPanelHorizontal}" Grid.Row="1">
-            <HyperlinkButton Content="&#xf8ac;" Tag="177" Grid.Column="1" Click="PlayPauseBtn_Click" Style="{StaticResource CompanionDisplayHyperlinkButtonLyricsViewGeneric}"/>
-            <HyperlinkButton x:Name="PlayPauseBtn" Tag="179" Content="&#xf8ae;" Grid.Column="2" Click="PlayPauseBtn_Click" Style="{StaticResource CompanionDisplayHyperlinkButtonLyricsViewPlay}"/>
-            <HyperlinkButton Content="&#xf8ad;" Style="{StaticResource CompanionDisplayHyperlinkButtonLyricsViewGeneric}" Tag="176" Grid.Column="3" Click="PlayPauseBtn_Click"/>
-            <HyperlinkButton Content="&#xe708;" Style="{StaticResource CompanionDisplayHyperlinkButtonLyricsViewGeneric}" Grid.Column="1" Click="SleepTimer_Click" Name="SleepTimer"/>
-            <ToggleButton Grid.Row="2" Content="&#xece7;" Checked="ToggleButton_Checked" Unchecked="ToggleButton_Unchecked" Style="{StaticResource CompanionDisplayToggleButtonIconLyricsView}"/>
-
+        <Rectangle Margin="0,-35,0,10" Style="{StaticResource CompanionDisplayImageOptionalBlurRectangleLyricsView}" Grid.RowSpan="3" Grid.Row="1" Width="650" Height="70" VerticalAlignment="Bottom" RadiusX="30" RadiusY="30" />
+        <StackPanel Style="{StaticResource CompanionDisplayStackPanelHorizontalBase}" Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center" Orientation="Horizontal" Spacing="10">
+            <Grid Margin="0,0,0,9">
+                <TextBlock x:Name="CurrentTime" Style="{StaticResource CompanionDisplayTimeStamp}" VerticalAlignment="Bottom" Width="40" HorizontalTextAlignment="Right" FontSize="10"/>
+            </Grid>
+            <Grid Margin="0,60,0,0" Grid.Row="2" PointerCaptureLost="Grid_PointerCaptureLost" PointerReleased="Grid_PointerCaptureLost" Style="{StaticResource CompanionDisplayGridTop}" Width="350">
+                <Slider Name="SongProgressBar" ManipulationStarted="SongProgressBar_ManipulationStarted" ManipulationCompleted="Grid_ManipulationCompleted" Tapped="SongProgressBar_Tapped" Style="{StaticResource CompanionDisplaySliderMedia}"/>
+            </Grid>
+            <Grid Style="{StaticResource CompanionDisplayGridRight}" Margin="0,0,0,9">
+                <TextBlock x:Name="EndTime" Style="{StaticResource CompanionDisplayTimeStamp}" VerticalAlignment="Bottom" Width="40" FontSize="10"/>
+            </Grid>
         </StackPanel>
-        <Grid Style="{StaticResource CompanionDisplayGridTop}" Grid.Row="2" Margin="35,-20,210,0">
-            <StackPanel Style="{StaticResource CompanionDisplayStackPanelPadding10Horizontal}">
-                <Grid Style="{StaticResource CompanionDisplayGridRadius8}">
-                    <Image x:Name="AlbumCoverImg" Style="{StaticResource CompanionDisplayImageLyricsView}"/>
-                </Grid>
-                <StackPanel Style="{StaticResource CompanionDisplayStackPanelMiddle}">
-                    <TextBlock x:Name="titleSong" Text="-" Style="{StaticResource CompanionDisplayVerticalCenterTextBlock}" Margin="0,0,10,0"/>
-                    <TextBlock x:Name="detailsSong" Text="-" Style="{StaticResource CompanionDisplayVerticalCenterTextBlock}" Opacity="0.8"/>
-                </StackPanel>
+
+        <StackPanel Style="{StaticResource CompanionDisplayStackPanelHorizontalBase}" Grid.Row="1" Width="660"  Spacing="5" >
+            <StackPanel Style="{StaticResource CompanionDisplayStackPanelHorizontalBase}" Margin="20,10,0,0" Width="100">
+                <HyperlinkButton Content="&#xf8ac;" Tag="177" Grid.Column="1" Click="PlayPauseBtn_Click" Style="{StaticResource CompanionDisplayHyperlinkButtonLyricsViewGeneric}" FontSize="12" Width="30" Padding="-10" CornerRadius="15"/>
+                <HyperlinkButton x:Name="PlayPauseBtn" Tag="179" Content="&#xf8ae;" Grid.Column="2" Click="PlayPauseBtn_Click" Style="{StaticResource CompanionDisplayHyperlinkButtonLyricsViewPlay}" FontSize="20" Width="30" Padding="-10" CornerRadius="15"/>
+                <HyperlinkButton Content="&#xf8ad;" Style="{StaticResource CompanionDisplayHyperlinkButtonLyricsViewGeneric}" Tag="176" Grid.Column="3" Click="PlayPauseBtn_Click" FontSize="12" Width="30" Padding="-10" CornerRadius="15"/>
             </StackPanel>
 
-        </Grid>
+            <Grid Style="{StaticResource CompanionDisplayGridRadius8}" Width="40" Height="40" Margin="0,2,0,0">
+                <Image x:Name="AlbumCoverImg" Style="{StaticResource CompanionDisplayImageLyricsView}"/>
+            </Grid>
+            <Grid Margin="5,30,0,0" Width="380">
+                <StackPanel>
+                    <StackPanel>
+                        <TextBlock x:Name="titleSong" Text="-" HorizontalAlignment="Left" FontWeight="Bold"/>
+                        <TextBlock x:Name="detailsSong" Text="-" Opacity="0.6" HorizontalAlignment="Left" />
+                    </StackPanel>
+                </StackPanel>
 
+            </Grid>
+            <StackPanel Style="{StaticResource CompanionDisplayStackPanelHorizontalBase}" Margin="0,10,0,0" Width="100">
+                <HyperlinkButton Content="&#xe708;" Style="{StaticResource CompanionDisplayHyperlinkButtonLyricsViewGeneric}" Grid.Column="1" Click="SleepTimer_Click" Name="SleepTimer" CornerRadius="20"/>
+                <ToggleButton Grid.Row="2" Content="&#xece7;" Checked="ToggleButton_Checked" Unchecked="ToggleButton_Unchecked" Style="{StaticResource CompanionDisplayToggleButtonIconLyricsView}" CornerRadius="20" />
+            </StackPanel>
+        </StackPanel>
         <Rectangle Name="CornerMask" Style="{StaticResource CompanionDisplayImageOptionalBlurRectangleButtonMask}"/>
-        <ToggleButton Style="{StaticResource CompanionDisplayToggleButtonIconPin}" Checked="ToggleButton1_Checked" Unchecked="ToggleButton1_Unchecked" Grid.RowSpan="2"/>
+        <ToggleButton Style="{StaticResource CompanionDisplayToggleButtonIconPin}" Checked="ToggleButton1_Checked" Unchecked="ToggleButton1_Unchecked" Grid.RowSpan="2" />
 
     </Grid>
 </Window>
