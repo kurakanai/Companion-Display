@@ -21,7 +21,7 @@
                     <Image Name="AlbumCoverImgFg" Stretch="UniformToFill"/>
                 </Grid>
                 <Canvas Height="{Binding ElementName=SongLyrics, Path=ActualHeight}">
-                    <TextBlock x:Name="SongLyrics" Style="{StaticResource CompanionDisplayMediaLyrics}" Width="480" Margin="15,-10,0,0">
+                    <TextBlock x:Name="SongLyrics" Style="{StaticResource CompanionDisplayMediaLyrics}" Width="480" Margin="15,-10,0,0" FontWeight="Bold">
                         <TextBlock.RenderTransform>
                             <TranslateTransform x:Name="LyricsTransform"/>
                         </TextBlock.RenderTransform>
@@ -30,21 +30,21 @@
                 <Grid Opacity="0" Loaded="SongStack_Loaded">
                     <StackPanel Name="SongStack" Margin="125,10,10,0">
                         <Canvas Height="{Binding ElementName=SongTitle, Path=ActualHeight}">
-                            <TextBlock x:Name="SongTitle" Style="{StaticResource CompanionDisplayMediaTitle}" SizeChanged="SongProgressBar_SizeChanged">
+                            <TextBlock x:Name="SongTitle" Style="{StaticResource CompanionDisplayMediaTitle}" SizeChanged="SongProgressBar_SizeChanged" FontWeight="Bold" FontSize="30">
                                 <TextBlock.RenderTransform>
                                     <TranslateTransform x:Name="TitleTransform"/>
                                 </TextBlock.RenderTransform>
                             </TextBlock>
                         </Canvas>
                         <Canvas Height="{Binding ElementName=SongInfo, Path=ActualHeight}">
-                            <TextBlock x:Name="SongInfo" Style="{StaticResource CompanionDisplayMediaSubtext}" SizeChanged="SongProgressBar_SizeChanged">
+                            <TextBlock x:Name="SongInfo" Style="{StaticResource CompanionDisplayMediaSubtext}" SizeChanged="SongProgressBar_SizeChanged" FontWeight="SemiBold" Opacity="0.9" FontSize="20">
                                 <TextBlock.RenderTransform>
                                     <TranslateTransform x:Name="InfoTransform"/>
                                 </TextBlock.RenderTransform>
                             </TextBlock>
                         </Canvas>
                         <Canvas Height="{Binding ElementName=AlbumName, Path=ActualHeight}">
-                            <TextBlock x:Name="AlbumName" Style="{StaticResource CompanionDisplayMediaSubtext}" SizeChanged="SongProgressBar_SizeChanged">
+                            <TextBlock x:Name="AlbumName" Style="{StaticResource CompanionDisplayMediaSubtext}" SizeChanged="SongProgressBar_SizeChanged" FontWeight="SemiBold" Opacity="0.8" FontSize="20">
                                 <TextBlock.RenderTransform>
                                     <TranslateTransform x:Name="AlbumTransform"/>
                                 </TextBlock.RenderTransform>
