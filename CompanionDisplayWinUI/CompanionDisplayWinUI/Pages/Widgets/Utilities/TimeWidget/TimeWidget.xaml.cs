@@ -452,6 +452,16 @@ namespace CompanionDisplayWinUI
             });
             GetAirplaneMode();
         }
+
+        private async void HyperlinkButton_Tapped_1(object sender, TappedRoutedEventArgs e)
+        {
+            try
+            {
+                await MusicAPI.currentSession.TrySkipPreviousAsync();
+            }
+            catch { }
+        }
+
         private void UpdateWiFi(Radio sender, object args)
         {
             DispatcherQueue.TryEnqueue(() =>

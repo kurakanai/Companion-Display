@@ -15,58 +15,65 @@
                     <ScrollView>
                         <StackPanel Width="250" Height="120" x:Name="BTStackBattery" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="10,10,10,0"/>
                     </ScrollView>
-                    <StackPanel Orientation="Vertical" Height="120" Margin="10,10,0,0" Spacing="-5">
-                        <TextBlock x:Name="FullDate" Text="{Binding CurrentDate}" FontSize="19" VerticalAlignment="Top" HorizontalAlignment="Left" FontWeight="Normal" Opacity="0.9"/>
+                    <StackPanel Orientation="Vertical" Margin="30,30,0,0" >
+                        <TextBlock x:Name="FullDate" Text="{Binding CurrentDate}" FontSize="21" VerticalAlignment="Top" HorizontalAlignment="Left" FontWeight="Normal" Opacity="0.9"/>
                         <Grid Height="70">
-                            <TextBlock x:Name="TimeLeft" Text="{Binding CurrentTimeSecs}" FontSize="50" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                            <TextBlock x:Name="TimeLeft" Text="{Binding CurrentTimeSecs}" FontSize="72" FontWeight="SemiBold" VerticalAlignment="Center"/>
                         </Grid>
                     </StackPanel>
-                    <ToggleButton Background="Transparent" BorderBrush="Transparent" Content="&#xe70f;" FontFamily="Segoe Fluent Icons" Name="Edit" Height="30" Width="50" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,5,30" Checked="Edit_Checked" Unchecked="Edit_Unchecked" CornerRadius="8"/>
+                    <ToggleButton Background="Transparent" BorderBrush="Transparent" Content="&#xe70f;" FontFamily="Segoe Fluent Icons" Name="Edit" Height="30" Width="30" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,30,0" Checked="Edit_Checked" Unchecked="Edit_Unchecked" CornerRadius="15" Padding="0"/>
                 </Grid>
                 <Grid>
-                    <GridView Name="TogglesView" Margin="3,-35,0,0" HorizontalAlignment="Center" CanDragItems="True" ReorderMode="Enabled" CanReorderItems="True" CanDrag="True" SelectionMode="None" AllowDrop="True">
+                    <GridView Name="TogglesView" Width="400" Margin="10,10,0,0" HorizontalAlignment="Left" CanDragItems="True" ReorderMode="Enabled" CanReorderItems="True" CanDrag="True" SelectionMode="None" AllowDrop="True">
                         <Grid Name="WiFiToggleGrid" Tag="0">
-                            <ToggleButton CornerRadius="8" Width="94" Height="50" FontFamily="Segoe Fluent Icons" Content="&#xe701;" x:Name="WiFiToggle" Tapped="WiFiToggle_Tapped" IsEnabled="False" IsHitTestVisible="False"/>
+                            <ToggleButton CornerRadius="38" Width="65" Height="65" FontFamily="Segoe Fluent Icons" Content="&#xe701;" x:Name="WiFiToggle" Tapped="WiFiToggle_Tapped" IsEnabled="False" IsHitTestVisible="False"/>
                         </Grid>
                         <Grid Name="BTToggleGrid" Tag="1">
-                            <ToggleButton CornerRadius="8" Width="94" Height="50" FontFamily="Segoe Fluent Icons" Content="&#xe702;" x:Name="BTToggle" Tapped="BTToggle_Tapped"  IsEnabled="False" IsHitTestVisible="False"/>
+                            <ToggleButton CornerRadius="38" Width="65" Height="65" FontFamily="Segoe Fluent Icons" Content="&#xe702;" x:Name="BTToggle" Tapped="BTToggle_Tapped"  IsEnabled="False" IsHitTestVisible="False"/>
                         </Grid>
                         <Grid Name="DarkModeToggleGrid" Tag="2">
-                            <ToggleButton CornerRadius="8" Width="94" Height="50" FontFamily="Segoe Fluent Icons" Content="&#xe790;" x:Name="DarkModeToggle" Tapped="DarkModeToggle_Tapped"/>
+                            <ToggleButton CornerRadius="38" Width="65" Height="65" FontFamily="Segoe Fluent Icons" Content="&#xe790;" x:Name="DarkModeToggle" Tapped="DarkModeToggle_Tapped"/>
                         </Grid>
                         <Grid Name="MuteToggleGrid" Tag="3">
-                            <ToggleButton CornerRadius="8" Width="94" Height="50" FontFamily="Segoe Fluent Icons" Content="&#xe74f;" x:Name="MuteToggle" Tapped="MuteToggle_Tapped"/>
+                            <ToggleButton CornerRadius="38" Width="65" Height="65" FontFamily="Segoe Fluent Icons" Content="&#xe74f;" x:Name="MuteToggle" Tapped="MuteToggle_Tapped"/>
                         </Grid>
                         <Grid Name="AirPlaneToggleGrid" Tag="4">
-                            <ToggleButton CornerRadius="8" Width="94" Height="50" FontFamily="Segoe Fluent Icons" Content="&#xe709;" x:Name="AirPlaneToggle" IsHitTestVisible="False"/>
+                            <ToggleButton CornerRadius="38" Width="65" Height="65" FontFamily="Segoe Fluent Icons" Content="&#xe709;" x:Name="AirPlaneToggle" IsHitTestVisible="False"/>
                         </Grid>
                         <Grid Name="ShutdownGrid" Tag="5">
-                            <Button CornerRadius="8" Width="94" Height="50" FontFamily="Segoe Fluent Icons" Content="&#xe7e8;" x:Name="Shutdown" Tag="shutdown -s -t 0" Tapped="Shutdown_Tapped"/>
+                            <Button CornerRadius="38" Width="65" Height="65" FontFamily="Segoe Fluent Icons" Content="&#xe7e8;" x:Name="Shutdown" Tag="shutdown -s -t 0" Tapped="Shutdown_Tapped"/>
                         </Grid>
                         <Grid Name="RestartGrid" Tag="6">
-                            <Button CornerRadius="8" Width="94" Height="50" FontFamily="Segoe Fluent Icons" Content="&#xe777;" x:Name="Restart" Tag="shutdown -r -t 0" Tapped="Shutdown_Tapped"/>
+                            <Button CornerRadius="38" Width="65" Height="65" FontFamily="Segoe Fluent Icons" Content="&#xe777;" x:Name="Restart" Tag="shutdown -r -t 0" Tapped="Shutdown_Tapped"/>
                         </Grid>
                         <Grid Name="SuspendGrid" Tag="7">
-                            <Button CornerRadius="8" Width="94" Height="50" FontFamily="Segoe Fluent Icons" Content="&#xe708;" x:Name="Suspend" Tag="%windir%\System32\rundll32.exe powrprof.dll,SetSuspendState 0,1,0" Tapped="Shutdown_Tapped"/>
+                            <Button CornerRadius="38" Width="65" Height="65" FontFamily="Segoe Fluent Icons" Content="&#xe708;" x:Name="Suspend" Tag="%windir%\System32\rundll32.exe powrprof.dll,SetSuspendState 0,1,0" Tapped="Shutdown_Tapped"/>
                         </Grid>
                         <Grid Name="LockGrid" Tag="8">
-                            <Button CornerRadius="8" Width="94" Height="50" FontFamily="Segoe Fluent Icons" Content="&#xe785;" x:Name="Lock" Tag="Rundll32.exe user32.dll,LockWorkStation" Tapped="Shutdown_Tapped"/>
+                            <Button CornerRadius="38" Width="65" Height="65" FontFamily="Segoe Fluent Icons" Content="&#xe785;" x:Name="Lock" Tag="Rundll32.exe user32.dll,LockWorkStation" Tapped="Shutdown_Tapped"/>
                         </Grid>
                         <Grid Name="LogoffGrid" Tag="9">
-                            <Button CornerRadius="8" Width="94" Height="50" FontFamily="Segoe Fluent Icons" Content="&#xf3b1;" x:Name="Logoff" Tag="%windir%\System32\shutdown.exe -l" Tapped="Shutdown_Tapped"/>
+                            <Button CornerRadius="38" Width="65" Height="65" FontFamily="Segoe Fluent Icons" Content="&#xf3b1;" x:Name="Logoff" Tag="%windir%\System32\shutdown.exe -l" Tapped="Shutdown_Tapped"/>
                         </Grid>
                     </GridView>
                 </Grid>
-                <Grid Margin="7,-3,7,0" CornerRadius="8">
-                    <Rectangle HorizontalAlignment="Left" Width="487" Fill="{ThemeResource SystemBaseLowColor}" Opacity="0.3" Height="50" />
+                <Grid Margin="350,-190,0,0" Width="132" Height="132" CornerRadius="28">
+                    <Rectangle HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Fill="{ThemeResource SystemBaseLowColor}" Opacity="0.3" />
                     <Image x:Name="Album" Height="50" Stretch="Fill" VerticalAlignment="Top" HorizontalAlignment="Left" Opacity="0.2" Width="500" />
                     <Rectangle Fill="{ThemeResource CustomAcrylicInAppLuminosity}" Grid.RowSpan="2"/>
-                    <Grid CornerRadius="8" Height="35" Margin="10" Width="35" HorizontalAlignment="Left">
-                        <Image x:Name="Album2"  Stretch="Fill" VerticalAlignment="Top" HorizontalAlignment="Left"/>
-                    </Grid>
-                    <TextBlock x:Name="SongTitle" Text="-" Margin="55,-3,90,0" VerticalAlignment="Center" FontWeight="Bold"/>
-                    <HyperlinkButton FontFamily="Segoe Fluent Icons" Content="&#xf8ad;" Margin="55,0,5,0" Height="40" Width="40" VerticalAlignment="Center" HorizontalAlignment="Right" Foreground="{ThemeResource SystemBaseHighColor}" Tapped="HyperlinkButton_Tapped"/>
-                    <HyperlinkButton FontFamily="Segoe Fluent Icons" x:Name="PlayPause" Content="&#xf8ae;" Margin="55,0,45,0" Height="40" Width="40" VerticalAlignment="Center" HorizontalAlignment="Right" Foreground="{ThemeResource SystemBaseHighColor}" Tapped="PlayPause_Tapped"/>
+                    <StackPanel VerticalAlignment="Center" Spacing="5">
+                        <Grid CornerRadius="8" Height="35" Width="35" HorizontalAlignment="Center" >
+                            <Image x:Name="Album2"  Stretch="Fill" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                        </Grid>
+                        <TextBlock x:Name="SongTitle" Text="-" VerticalAlignment="Center" HorizontalAlignment="Center" FontWeight="Bold"/>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                            <HyperlinkButton FontFamily="Segoe Fluent Icons" Content="&#xf8ac;" Height="30" Width="30" Padding="0" CornerRadius="15" Foreground="{ThemeResource SystemBaseHighColor}" Tapped="HyperlinkButton_Tapped_1"/>
+                            <HyperlinkButton FontFamily="Segoe Fluent Icons" x:Name="PlayPause" Content="&#xf8ae;" Height="30" Padding="0" CornerRadius="15" Width="30" Foreground="{ThemeResource SystemBaseHighColor}" Tapped="PlayPause_Tapped"/>
+                            <HyperlinkButton FontFamily="Segoe Fluent Icons" Content="&#xf8ad;" Height="30" Width="30" Padding="0" CornerRadius="15" Foreground="{ThemeResource SystemBaseHighColor}" Tapped="HyperlinkButton_Tapped"/>
+
+                        </StackPanel>
+                    </StackPanel>
+                    
 
                 </Grid>
 
