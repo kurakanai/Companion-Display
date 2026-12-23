@@ -124,7 +124,7 @@
             <Grid>
                 <Rectangle RightTapped="GridView_RightTapped" Style="{StaticResource CompanionDisplayBackgroundRectangle}"/>
                 <StackPanel Style="{StaticResource CompanionDisplayStackPanelBrowser}">
-                    <TextBox Style="{StaticResource CompanionDisplayAddressBarTextBox}" Name="AddressBar" x:Uid="SearchInsertURL" KeyDown="AddressBar_KeyDown"/>
+                    <TextBox Style="{StaticResource CompanionDisplayAddressBarTextBox}" MinWidth="500" Padding="18,18,0,0" CornerRadius="25" BorderThickness="0" Name="AddressBar" x:Uid="SearchInsertURL" KeyDown="AddressBar_KeyDown"/>
                     <Grid>
                         <GridView Name="Launchpad" Style="{StaticResource CompanionDisplayGridViewLaunchpad}" DragItemsCompleted="Launchpad_LayoutUpdated" LayoutUpdated="Launchpad_LayoutUpdated_1"/>
                         <TextBlock Name="NoItem" x:Uid="LaunchpadNoItems" Style="{StaticResource CompanionDisplayTextBlockNoItemsLaunchpad}"/>

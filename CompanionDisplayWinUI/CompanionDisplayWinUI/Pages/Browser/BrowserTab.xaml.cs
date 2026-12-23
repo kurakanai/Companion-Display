@@ -81,9 +81,8 @@ namespace CompanionDisplayWinUI
                     Grid grid0 = new();
                     Grid grid1 = new()
                     {
-                        CornerRadius = new CornerRadius(8),
-                        Width = 150,
-                        Height = 150
+                        Width = 20,
+                        Height = 20
                     };
                     grid1.Children.Add(image);
                     Button button = BrowserAPI.CreateLaunchPadButton(grid1, new Microsoft.UI.Xaml.Media.FontFamily("Segoe UI Variable Display Light"), "");
@@ -291,9 +290,8 @@ namespace CompanionDisplayWinUI
                                 Grid grid = new();
                                 Grid grid1 = new()
                                 {
-                                    CornerRadius = new CornerRadius(10),
-                                    Width = 150,
-                                    Height = 150
+                                    Width = 20,
+                                    Height = 20
                                 };
                                 grid1.Children.Add(BrowserAPI.GetWebsiteIcon(new System.Uri(fix)));
                                 Button button = BrowserAPI.CreateLaunchPadButton(grid1, new Microsoft.UI.Xaml.Media.FontFamily("Segoe UI Variable Display Light"), "");
@@ -309,7 +307,7 @@ namespace CompanionDisplayWinUI
                     {
 
                     }
-                    Launchpad.Visibility = (Visibility)Convert.ToByte(!(Launchpad.Items.Count == 0));
+                    NoItem.Visibility = (Visibility)Convert.ToByte(!(Launchpad.Items.Count == 0));
                 });
                 FTU = !FTU;
                 bool isAdmin = Globals.IsAdmin || Globals.LockLayout;

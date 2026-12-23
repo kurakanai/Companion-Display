@@ -56,12 +56,13 @@ namespace CompanionDisplayWinUI.API
             return new Button
             {
                 Name = name,
-                Height = 200,
-                Width = 200,
-                CornerRadius = new Microsoft.UI.Xaml.CornerRadius(8),
+                Height = 50,
+                Width = 50,
+                CornerRadius = new Microsoft.UI.Xaml.CornerRadius(25),
                 FontFamily = font,
                 Content = content,
-                FontSize = 72,
+                FontSize = 20,
+                Padding = new Microsoft.UI.Xaml.Thickness(0),
                 AllowDrop = true
             };
         }

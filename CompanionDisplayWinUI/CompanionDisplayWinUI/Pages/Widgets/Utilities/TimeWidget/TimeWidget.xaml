@@ -57,7 +57,7 @@
                         </Grid>
                     </GridView>
                 </Grid>
-                <Grid Margin="350,-190,0,0" Width="132" Height="132" CornerRadius="28">
+                <Grid Margin="350,-190,0,0" Width="132" Height="132" CornerRadius="35">
                     <Rectangle HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Fill="{ThemeResource SystemBaseLowColor}" Opacity="0.3" />
                     <Image x:Name="Album" Height="50" Stretch="Fill" VerticalAlignment="Top" HorizontalAlignment="Left" Opacity="0.2" Width="500" />
                     <Rectangle Fill="{ThemeResource CustomAcrylicInAppLuminosity}" Grid.RowSpan="2"/>

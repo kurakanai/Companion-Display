@@ -11,16 +11,21 @@
 
     <Grid Name="MainGrid">
         <Grid.RowDefinitions>
-            <RowDefinition Height="40" x:Name="ControlsRow"/>
+            <RowDefinition Height="50" x:Name="ControlsRow"/>
             <RowDefinition/>
         </Grid.RowDefinitions>
-        <Button Margin="5,4,0,0" Content="&#xe76b;" Click="Button_Click" Style="{StaticResource CompanionDisplayBrowserButton}"/>
-        <Button Margin="58,4,0,0" Content="&#xe76c;" Click="Button_Click_1" Style="{StaticResource CompanionDisplayBrowserButton}"/>
-        <Button Margin="111,4,0,0" Content="&#xe72c;" Click="Button_Click_5" Style="{StaticResource CompanionDisplayBrowserButton}"/>
-        <Button Margin="164,4,0,0" Content="&#xe80f;" Click="Button_Click_2" Style="{StaticResource CompanionDisplayBrowserButton}"/>
-        <Button Margin="0,4,58,0" Content="&#xe896;" Click="Button_Click_3" Style="{StaticResource CompanionDisplayBrowserButtonRight}"/>
-        <Button Margin="0,4,5,0" Content="&#xf738;" Click="Button_Click_4" Style="{StaticResource CompanionDisplayBrowserButtonRight}"/>
-        <TextBox Name="AddressBar" Style="{StaticResource CompanionDisplaySearchTextBox}" Margin="217,4,111,0" KeyDown="AddressBar_KeyDown" GotFocus="AddressBar_GotFocus"/>
+        <StackPanel Margin="10,0,0,0" VerticalAlignment="Center" Orientation="Horizontal" Spacing="2">
+            <Button Content="&#xe76b;" Click="Button_Click" Style="{StaticResource CompanionDisplayBrowserButton}"/>
+            <Button Content="&#xe76c;" Click="Button_Click_1" Style="{StaticResource CompanionDisplayBrowserButton}"/>
+            <Button Content="&#xe72c;" Click="Button_Click_5" Style="{StaticResource CompanionDisplayBrowserButton}"/>
+            <Button  Content="&#xe80f;" Click="Button_Click_2" Style="{StaticResource CompanionDisplayBrowserButton}"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Right" Spacing="2" Margin="0,0,10,0">
+            <Button Content="&#xe896;" Click="Button_Click_3" Style="{StaticResource CompanionDisplayBrowserButtonRight}"/>
+            <Button Content="&#xf738;" Click="Button_Click_4" Style="{StaticResource CompanionDisplayBrowserButtonRight}"/>
+        </StackPanel>
+
+        <TextBox Name="AddressBar" VerticalAlignment="Center" Style="{StaticResource CompanionDisplaySearchTextBox}" Height="32" Margin="147,0,79,0" KeyDown="AddressBar_KeyDown" GotFocus="AddressBar_GotFocus" CornerRadius="16"/>
         <WebView2 x:Name="WebView" Grid.Row="2" NavigationCompleted="WebView_NavigationCompleted" Loaded="WebView_Loaded" CoreWebView2Initialized="WebView_CoreWebView2Initialized"/>
     </Grid>
 </Page>

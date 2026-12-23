@@ -48,8 +48,7 @@
 
     <Style x:Key="CompanionDisplayTextBlockNoItemsLaunchpad" TargetType="TextBlock" BasedOn="{StaticResource CompanionDisplayMacroTextBlock}">
         <Setter Property="IsHitTestVisible" Value="False"/>
-        <Setter Property="FontSize" Value="36"/>
-        <Setter Property="Padding" Value="20"/>
+        <Setter Property="FontSize" Value="20"/>
         <Setter Property="TextWrapping" Value="Wrap"/>
         <Setter Property="HorizontalTextAlignment" Value="Center"/>
     </Style>
