@@ -305,7 +305,7 @@ namespace CompanionDisplayWinUI
                     {
                         Height = 300,
                         Width = 500,
-                        CornerRadius = new CornerRadius(8),
+                        CornerRadius = new CornerRadius(32),
                         Background = (AcrylicBrush)Application.Current.Resources["CustomAcrylicInAppLuminosity"],
                     };
                     grid.Loaded += Workarounds.BugcheckAcrylic;
@@ -318,7 +318,7 @@ namespace CompanionDisplayWinUI
                         Width = 500,
                         FontSize = 100,
                         Margin = new Thickness(0),
-                        CornerRadius = new CornerRadius(8),
+                        CornerRadius = new CornerRadius(32),
                         BorderThickness = new Thickness(0),
                         Background = new SolidColorBrush(Color.FromArgb(0, 0, 0, 0)),
                         AllowDrop = false,
@@ -341,7 +341,7 @@ namespace CompanionDisplayWinUI
                             Frame frame = new()
                             {
                                 Name = "UpdateWidget1",
-                                CornerRadius = new CornerRadius(8),
+                                CornerRadius = new CornerRadius(32),
                             };
                             frame.RightTapped += Frame_RightTapped;
                             BasicGridView.Items.Insert(0, frame);

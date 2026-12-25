@@ -61,7 +61,7 @@ namespace CompanionDisplayWinUI.API
             Type type = Type.GetType((string)patched[0]);
             CommonWidgetContainer commonWidget = new(type)
             {
-                CornerRadius = new CornerRadius(8),
+                CornerRadius = new CornerRadius(32),
                 Background = (AcrylicBrush)Application.Current.Resources["CustomAcrylicInAppLuminosity"],
             };
             if ((bool)patched[2])

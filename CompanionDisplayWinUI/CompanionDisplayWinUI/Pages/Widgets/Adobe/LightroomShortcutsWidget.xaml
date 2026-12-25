@@ -12,21 +12,16 @@
     Width="500" Height="300">
 
     <Grid>
-        <StackPanel Style="{StaticResource CompanionDisplayStackPanelMiddle}">
+        <StackPanel Style="{StaticResource CompanionDisplayStackPanelMiddle}" Spacing="30">
             <StackPanel Style="{StaticResource CompanionDisplayAdobeStackPanel}">
                 <Button Content="&#xe7a7;" Grid.Column="1" Name="UndoButton" Tapped="PressKeyCTRL" Tag="90" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
                 <Button Content="&#xE74E;" Grid.Column="1" Name="SaveButton" Tapped="PressKeyCTRL" Tag="83" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
-            </StackPanel>
-
-            <StackPanel Style="{StaticResource CompanionDisplayAdobeStackPanel}">
                 <Button Content="&#xE91B;" Name="DevelopModuleButton" Grid.Column="1" Tag="68" Tapped="PressKeyNoModifiers" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
                 <Button Content="&#xE80A;" x:Name="GridViewButton" Grid.Column="3" Tapped="PressKeyNoModifiers" Tag="71" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
             </StackPanel>
             <StackPanel Style="{StaticResource CompanionDisplayAdobeStackPanel}">
                 <Button Content="&#xe7a8;" Grid.Column="1" Name="CropToolButton" Tag="82" Tapped="PressKeyNoModifiers" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
                 <Button Content="&#xE8A3;" x:Name="ZoomToolButton" Grid.Column="3" Tag="90" Tapped="PressKeyNoModifiers" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
-            </StackPanel>
-            <StackPanel Style="{StaticResource CompanionDisplayAdobeStackPanel}">
                 <Button Content="&#xE8C8;" Name="CopyButton" Grid.Column="3" Tag="67" Tapped="PressKeyCTRL" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
                 <Button Content="&#xE77F;" Name="PasteButton" Grid.Column="1" Tag="86" Tapped="PressKeyCTRL" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
             </StackPanel>

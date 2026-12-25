@@ -12,20 +12,16 @@
     Width="500" Height="300">
 
     <Grid>
-        <StackPanel Style="{StaticResource CompanionDisplayStackPanelMiddle}">
+        <StackPanel Style="{StaticResource CompanionDisplayStackPanelMiddle}" Spacing="30">
             <StackPanel Style="{StaticResource CompanionDisplayAdobeStackPanel}">
                 <Button Content="&#xe7a7;" Grid.Column="1" Name="UndoButton" Tapped="PressKeyCTRL" Tag="90" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
                 <Button Content="&#xE74E;" Grid.Column="1" Name="SaveButton" Tapped="PressKeyCTRL" Tag="83" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
-            </StackPanel>
-            <StackPanel Style="{StaticResource CompanionDisplayAdobeStackPanel}">
                 <Button Content="&#xE721;" Name="FindToolButton" Grid.Column="1" Tag="70" Tapped="PressKeyCTRL" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
                 <Button Content="&#xE749;" x:Name="PrintButton" Grid.Column="3" Tapped="PressKeyCTRL" Tag="80" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
             </StackPanel>
             <StackPanel Style="{StaticResource CompanionDisplayAdobeStackPanel}">
                 <Button Content="&#xe8b3;" Grid.Column="1" Name="SelectAllButton" Tag="65" Tapped="PressKeyCTRL" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
                 <Button Content="&#xef60;" x:Name="EditTextButton" Grid.Column="3" Tag="69" Tapped="PressKeyNoModifiers" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
-            </StackPanel>
-            <StackPanel Style="{StaticResource CompanionDisplayAdobeStackPanel}">
                 <Button Content="&#xE8C8;" Name="CopyButton" Grid.Column="3" Tag="67" Tapped="PressKeyCTRL" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
                 <Button Content="&#xE77F;" Name="PasteButton" Grid.Column="1" Tag="86" Tapped="PressKeyCTRL" Style="{StaticResource CompanionDisplayAdobeShortcutButton}"/>
             </StackPanel>

@@ -61,7 +61,7 @@ namespace CompanionDisplayWinUI.API
             Thread thread = new(UpdateSensor);
             thread.Start();
         }
-        public static void UpdateSensorValue(ISensor sensor, double lastValue, TextBlock textBlock, ProgressRing ring, string termination, DispatcherQueue dispatcher, bool extraPrecision)
+        public static void UpdateSensorValue(ISensor sensor, double lastValue, TextBlock textBlock, TextBlock term, ProgressRing ring, string termination, DispatcherQueue dispatcher, bool extraPrecision)
         {
             if (sensor == null) return;
             double? rawValue = sensor.Value;
@@ -72,10 +72,10 @@ namespace CompanionDisplayWinUI.API
             var currentHW = Globals.CurrentHW;
             if (currentHW != sensor.Hardware && currentHW != sensor.Hardware?.Parent) return;
             double? maxVal = sensor.Max;
-            string displayText = $"{value}{termination}";
             dispatcher.TryEnqueue(() =>
             {
-                textBlock.Text = displayText;
+                textBlock.Text = $"{value}";
+                term.Text = $"{termination}";
                 if (ring != null)
                 {
                     ring.Value = value;

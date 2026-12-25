@@ -50,7 +50,7 @@ namespace CompanionDisplayWinUI
                                 }
                             }
                         }
-                        NoSensorsWarning.Visibility = (Visibility)Convert.ToByte(!(ComponentSensorStack.Children.Count == 1));
+                        NoSensorsWarning.Visibility = (Visibility)Convert.ToByte(!(ComponentSensorStack.Items.Count == 1));
                     }
                     catch { }
                     foreach (ISensor sensor in hardware.Sensors)
@@ -62,7 +62,9 @@ namespace CompanionDisplayWinUI
                         };
                         AddSensors(sensor, frame);
                     }
-                    NoSensorsWarning.Visibility = (Visibility)Convert.ToByte(!(ComponentSensorStack.Children.Count == 1));
+                    if(ComponentSensorStack.Items.Count != 1){
+                        ComponentSensorStack.Items.Remove(NoSensorsWarning);
+                    }
                 }
                 catch { }
                 LoadFinished = true;
@@ -71,7 +73,7 @@ namespace CompanionDisplayWinUI
         private void AddSensors(ISensor sensor, Frame frame)
         {
             SharedSensorLayout sharedSensorLayout = new SharedSensorLayout(sensor);
-            ComponentSensorStack.Children.Add(sharedSensorLayout);
+            ComponentSensorStack.Items.Add(sharedSensorLayout);
         }
     }
 }

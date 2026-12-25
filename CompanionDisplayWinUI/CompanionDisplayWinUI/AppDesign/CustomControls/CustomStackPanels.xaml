@@ -43,7 +43,8 @@
 
     <Style x:Key="CompanionDisplayAdobeStackPanel" TargetType="StackPanel" BasedOn="{StaticResource CompanionDisplayDefaultStackPanel}">
         <Setter Property="Orientation" Value="Horizontal"/>
-        <Setter Property="Margin" Value="10,0,0,0"/>
+        <Setter Property="Spacing" Value="10"/>
+        <Setter Property="HorizontalAlignment" Value="Center"/>
     </Style>
     <Style x:Key="CompanionDisplayStackPanelMiddle" TargetType="StackPanel" BasedOn="{StaticResource CompanionDisplayDefaultStackPanel}">
         <Setter Property="VerticalAlignment" Value="Center"/>

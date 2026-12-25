@@ -9,10 +9,12 @@
     Loaded="Page_Loaded" Unloaded="Page_Unloaded"
     mc:Ignorable="d">
 
-    <Grid Name="GridMain" Height="50">
-        <Image Height="30" Width="30" HorizontalAlignment="Left" Margin="10" Name="ProcessImage" Tapped="SysIcon_Tapped"/>
-        <SymbolIcon Symbol="Volume" Height="30" Width="30" Margin="10" HorizontalAlignment="Left" Name="SysIcon" Tapped="SysIcon_Tapped"/>
-        <TextBlock Margin="50,5,300,5" Text="-" VerticalAlignment="Center" Name="ProcessName"/>
-        <Slider Margin="190,5,10,5" VerticalAlignment="Center" Name="Volume" ValueChanged="Volume_ValueChanged" ManipulationStarting="Volume_ManipulationStarting" ManipulationCompleted="Volume_ManipulationCompleted" ManipulationMode="All"/>
-    </Grid>
+    <StackPanel Name="GridMain" Margin="10,30,0,0">
+        <Slider HorizontalAlignment="Center" TickFrequency="10" TickPlacement="Outside" Height="150"  VerticalAlignment="Center" Name="Volume" Orientation="Vertical" ValueChanged="Volume_ValueChanged" ManipulationStarting="Volume_ManipulationStarting" ManipulationCompleted="Volume_ManipulationCompleted" ManipulationMode="All"/>
+        <Grid>
+            <Image Height="30" Width="30" HorizontalAlignment="Center" Margin="10" Name="ProcessImage" Tapped="SysIcon_Tapped"/>
+            <SymbolIcon Symbol="Volume" Height="30" Width="30" Margin="10" HorizontalAlignment="Center" Name="SysIcon" Tapped="SysIcon_Tapped"/>
+        </Grid>
+        
+    </StackPanel>
 </Page>

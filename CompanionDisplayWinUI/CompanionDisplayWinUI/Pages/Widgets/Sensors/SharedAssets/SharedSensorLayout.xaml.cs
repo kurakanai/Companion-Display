@@ -57,9 +57,7 @@ public sealed partial class SharedSensorLayout : UserControl
                 sensorSuffix = "V";
                 break;
         }
-        SensorTypeTextBox.Text = sensor.SensorType.ToString();
         SensorNameTextBox.Text = sensor.Name;
-        TempProgress.Visibility = (sensorSuffix == "%" || sensorSuffix == "ªC") ? Visibility.Visible : Visibility.Collapsed;
         needsExtraPrecision = sensorSuffix == "V";
     }
     private string sensorSuffix;
@@ -76,7 +74,7 @@ public sealed partial class SharedSensorLayout : UserControl
     }
     private void UpdateUI()
     {
-        HardwareMonitorAPI.UpdateSensorValue(sensor, lastValue, Load, TempProgress, sensorSuffix, DispatcherQueue, needsExtraPrecision);
+        HardwareMonitorAPI.UpdateSensorValue(sensor, lastValue, Load, Termin, TempProgress, sensorSuffix, DispatcherQueue, needsExtraPrecision);
     }
 
 }

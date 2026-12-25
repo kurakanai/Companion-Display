@@ -84,8 +84,11 @@
         <Setter Property="Text" Value="-"/>
         <Setter Property="Foreground" Value="{ThemeResource SystemBaseMediumColor}"/>
     </Style>
-    <Style x:Key="CompanionDisplaySensorRightBase" TargetType="TextBlock" BasedOn="{StaticResource CompanionDisplaySensorLeftBase}">
-        <Setter Property="HorizontalAlignment" Value="Right"/>
+    <Style x:Key="CompanionDisplaySensorMiddleName" TargetType="TextBlock" BasedOn="{StaticResource CompanionDisplaySensorLeftName}">
+        <Setter Property="HorizontalTextAlignment" Value="Center"/>
+    </Style>
+    <Style x:Key="CompanionDisplaySensorMiddleBase" TargetType="TextBlock" BasedOn="{StaticResource CompanionDisplaySensorLeftBase}">
+        <Setter Property="HorizontalAlignment" Value="Center"/>
     </Style>
     <Style x:Key="CompanionDisplaySensorRight" TargetType="TextBlock" BasedOn="{StaticResource CompanionDisplaySensorRightBase}">
         <Setter Property="Margin" Value="0,0,10,0"/>

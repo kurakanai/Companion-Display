@@ -34,7 +34,7 @@ namespace CompanionDisplayWinUI
                     Frame frame = new()
                     {
                         Name = "Widget" + i,
-                        CornerRadius = new CornerRadius(8),
+                        CornerRadius = new CornerRadius(32),
                         Background = (AcrylicBrush)Application.Current.Resources["CustomAcrylicInAppLuminosity"]
                     };
                     frame.Loaded += Workarounds.BugcheckAcrylic;

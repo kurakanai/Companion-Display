@@ -7,18 +7,17 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d" Height="300" Width="500" Tag="UtilWidgets">
-
     <Grid>
-        <ScrollView Padding="10" VerticalScrollBarVisibility="Hidden" HorizontalScrollMode="Disabled">
-            <StackPanel Spacing="2" >
-                <DropDownButton Name="CurrentDevice" HorizontalContentAlignment="Left" HorizontalAlignment="Stretch" x:Uid="SelectAudioDevice">
-                    <DropDownButton.Flyout>
-                        <MenuFlyout x:Name="ListOfDevices" Placement="Bottom">
-                        </MenuFlyout>
-                    </DropDownButton.Flyout>
-                </DropDownButton>
-                <Frame Name="DeviceView"/>
-            </StackPanel>
-        </ScrollView>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="35"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <DropDownButton CornerRadius="15" Margin="5,5,5,0" Name="CurrentDevice" HorizontalContentAlignment="Left" HorizontalAlignment="Stretch" x:Uid="SelectAudioDevice">
+            <DropDownButton.Flyout>
+                <MenuFlyout x:Name="ListOfDevices" Placement="Bottom">
+                </MenuFlyout>
+            </DropDownButton.Flyout>
+        </DropDownButton>
+        <Frame Name="DeviceView" Grid.Row="1"/>
     </Grid>
 </Page>

@@ -39,7 +39,7 @@ namespace CompanionDisplayWinUI
                         mDevice.AudioEndpointVolume.OnVolumeNotification += UpdateVolStuff;
                         Volume.Value = mDevice.AudioEndpointVolume.MasterVolumeLevelScalar * 100;
                         SysIcon.Visibility = Visibility.Visible;
-                        ProcessName.Text = AppStrings.volumeMaster;
+                        ToolTipService.SetToolTip(SysIcon, AppStrings.volumeMaster);
                         IsGlobal = true;
                     }
                     catch { }
@@ -54,12 +54,15 @@ namespace CompanionDisplayWinUI
                         Volume.Value = audio.SimpleAudioVolume.MasterVolume * 100;
                         if (audio.IsSystemSoundsSession)
                         {
-                            ProcessName.Text = AppStrings.volumeSystem;
+                            ToolTipService.SetToolTip(SysIcon, AppStrings.volumeSystem);
                             SysIcon.Visibility = Visibility.Visible;
                         }
                         else
                         {
-                            using (var p = Process.GetProcessById((int)audio.GetProcessID)) { ProcessName.Text = p.ProcessName; }
+                            using (var p = Process.GetProcessById((int)audio.GetProcessID)) {
+                                ToolTipService.SetToolTip(ProcessImage, p.ProcessName);
+                                ToolTipService.SetToolTip(SysIcon, p.ProcessName);
+                            }
                             SysIcon.Visibility = Visibility.Collapsed;
                         }
                         using var process = Process.GetProcessById((int)audio.GetProcessID);
@@ -182,7 +185,7 @@ namespace CompanionDisplayWinUI
 
         private void SysIcon_Tapped(object sender, TappedRoutedEventArgs e)
         {
-            if(ProcessName.Text == AppStrings.volumeMaster)
+            if (ToolTipService.GetToolTip(SysIcon) is string tooltipText && tooltipText == AppStrings.volumeMaster)
             {
                 mDevice.AudioEndpointVolume.Mute = !mDevice.AudioEndpointVolume.Mute;
                 if (mDevice.AudioEndpointVolume.Mute)

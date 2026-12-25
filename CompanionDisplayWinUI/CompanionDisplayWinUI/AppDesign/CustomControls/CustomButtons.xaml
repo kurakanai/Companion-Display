@@ -5,7 +5,7 @@
 
     <!--Base styles-->
     <Style x:Key="CompanionDisplayStandardButton" TargetType="Button" BasedOn="{StaticResource DefaultButtonStyle}">
-        <Setter Property="CornerRadius" Value="8"/>
+        <Setter Property="CornerRadius" Value="25"/>
     </Style>
 
     <Style x:Key="CompanionDisplayRepeatButton" TargetType="RepeatButton" BasedOn="{StaticResource RepeatButtonRevealStyle}">
@@ -22,7 +22,8 @@
     </Style>
 
     <Style x:Key="CompanionDisplayHyperlinkButton" TargetType="HyperlinkButton" BasedOn="{StaticResource DefaultHyperlinkButtonStyle}">
-        <Setter Property="CornerRadius" Value="8"/>
+        <Setter Property="CornerRadius" Value="25"/>
+        <Setter Property="Padding" Value="0"/>
     </Style>
 
     <Style x:Key="CompanionDisplayHyperlinkButtonIcons" TargetType="HyperlinkButton" BasedOn="{StaticResource CompanionDisplayHyperlinkButton}">
@@ -126,8 +127,11 @@
 
     <!--Adobe Specific-->
     <Style x:Key="CompanionDisplayAdobeShortcutButton" TargetType="Button" BasedOn="{StaticResource CompanionDisplayIconButton}">
-        <Setter Property="Width" Value="239"/>
-        <Setter Property="Height" Value="68"/>
+        <Setter Property="Width" Value="100"/>
+        <Setter Property="Height" Value="100"/>
+        <Setter Property="FontSize" Value="28"/>
+        <Setter Property="CornerRadius" Value="50"/>
+
         <Setter Property="HorizontalAlignment" Value="Stretch"/>
     </Style>
 

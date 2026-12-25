@@ -7,16 +7,25 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     Loaded="UserControl_Loaded" Unloaded="Page_Unloaded"
-    mc:Ignorable="d">
+    mc:Ignorable="d" Width="125" Height="110" >
 
     <Grid>
+        <StackPanel HorizontalAlignment="Center" Spacing="5">
+            <Grid>
+                <ProgressRing Name="TempProgress" Style="{StaticResource CompanionDisplaySensorProgressRing}"/>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock Name="Termin" Text="-" FontWeight="Bold" HorizontalTextAlignment="Center" Style="{StaticResource CompanionDisplaySensorMiddleBase}" FontSize="12" Opacity="0.8" Margin="0,-15,0,0" Height="12"  />
+                    <TextBlock Name="Load" Text="-" FontWeight="Bold" HorizontalTextAlignment="Center" Style="{StaticResource CompanionDisplaySensorMiddleBase}" FontSize="20" Height="20" />
+                </StackPanel>
+                
+            </Grid>
+           
+            <TextBlock Name="SensorNameTextBox" Style="{StaticResource CompanionDisplaySensorMiddleName}" HorizontalAlignment="Center"/>
+        </StackPanel>
         <StackPanel Orientation="Horizontal" Spacing="5" Style="{StaticResource CompanionDisplayStackPanelHorizontalBase}">
-            <TextBlock Name="SensorTypeTextBox" x:Uid="Load" Style="{StaticResource CompanionDisplaySensorLeftBase}"/>
-            <TextBlock Name="SensorNameTextBox"  Style="{StaticResource CompanionDisplaySensorLeftName}"/>
+            
         </StackPanel>
         <StackPanel Orientation="Horizontal" Spacing="5" Style="{StaticResource CompanionDisplayStackPanelHorizontal}" >
-            <TextBlock Name="Load" Text="-" Style="{StaticResource CompanionDisplaySensorRightBase}"/>
-            <ProgressRing Name="TempProgress" Style="{StaticResource CompanionDisplaySensorProgressRing}"/>
         </StackPanel>
     </Grid>
 </UserControl>
