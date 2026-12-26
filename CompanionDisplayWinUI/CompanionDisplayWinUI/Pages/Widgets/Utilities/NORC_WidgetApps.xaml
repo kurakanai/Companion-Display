@@ -12,9 +12,9 @@
 
     <Grid>
         <Rectangle Style="{StaticResource CompanionDisplayFillerRectangle}" RightTapped="MainGrid_RightTapped"/>
-        <TextBlock Style="{StaticResource CompanionDisplayTextBlockNoItemsLaunchpad}" Name="EmptyApps" x:Uid="EmptyApps"/>
+        <TextBlock Style="{StaticResource CompanionDisplayTextBlockNoItemsLaunchpad}" Name="EmptyApps" x:Uid="EmptyApps" FontSize="20" Margin="70" FontWeight="Bold"/>
         <Grid Name="MainGrid">
-            <GridView Name="BasicGridView" Style="{StaticResource CompanionDisplayGridViewDraggableLaunchpad}"  DragItemsCompleted="BasicGridView_DragItemsCompleted"/>
+            <GridView Name="BasicGridView" Style="{StaticResource CompanionDisplayGridViewDraggableLaunchpad}" Margin="20,0,20,0" Padding="0,25,0,25" HorizontalAlignment="Center" DragItemsCompleted="BasicGridView_DragItemsCompleted"/>
         </Grid>
     </Grid>
 </common:EmbeddedRCWidget>

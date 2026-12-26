@@ -1,5 +1,6 @@
 using CompanionDisplayWinUI.API;
 using CompanionDisplayWinUI.ClassImplementations;
+using Microsoft.UI.Text;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
 using Microsoft.UI.Xaml.Input;
@@ -42,10 +43,11 @@ namespace CompanionDisplayWinUI
                 {
                     Name = "AddWidget",
                     Content = AppStrings.addToStack,
-                    FontFamily = new FontFamily("Segoe UI Variable Display Light"),
+                    FontFamily = new FontFamily("Segoe UI Variable Display"),
                     Height = 300,
                     Width = 500,
-                    FontSize = 36,
+                    FontWeight = FontWeights.Bold,
+                    FontSize = 28,
                     Margin = new Thickness(0),
                     CornerRadius = new CornerRadius(10),
                     BorderThickness = new Thickness(0),

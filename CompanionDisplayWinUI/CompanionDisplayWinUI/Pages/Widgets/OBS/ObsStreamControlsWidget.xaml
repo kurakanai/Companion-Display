@@ -11,20 +11,17 @@
 
     <Grid>
         <StackPanel Spacing="2" VerticalAlignment="Center">
-            <StackPanel Orientation="Horizontal" Spacing="2" Margin="10,0,0,0">
-                <ToggleButton Content="&#xe93e;" FontFamily="Segoe Fluent Icons" Grid.Column="1" Width="239" Height="68" Name="StreamButton" Tag="Streaming" HorizontalAlignment="Stretch" Tapped="StreamButton_Tapped"/>
-                <ToggleButton Content="&#xf781;" FontFamily="Segoe Fluent Icons" Grid.Column="1" Width="239" Height="68" Name="MicButton" Tag="Toggle Microphone" HorizontalAlignment="Stretch" Tapped="MicButton_Tapped"/>
+            <StackPanel Orientation="Horizontal" Spacing="10"  HorizontalAlignment="Center">
+                <ToggleButton Content="&#xe93e;" FontFamily="Segoe Fluent Icons" Grid.Column="1" Width="100" Height="100" CornerRadius="50" Name="StreamButton" Tag="Streaming" HorizontalAlignment="Stretch" Tapped="StreamButton_Tapped" FontSize="28"/>
+                <ToggleButton Content="&#xf781;" FontFamily="Segoe Fluent Icons" Grid.Column="1" Width="100" Height="100" CornerRadius="50" Name="MicButton" Tag="Toggle Microphone" HorizontalAlignment="Stretch" Tapped="MicButton_Tapped"  FontSize="28"/>
+                <ToggleButton Content="&#xe7c8;" FontFamily="Segoe Fluent Icons" Grid.Column="1" Name="RecordButton" Tag="Recording" Width="100" Height="100" CornerRadius="50" HorizontalAlignment="Stretch"  Tapped="StreamButton_Tapped"  FontSize="28"/>
+                <ToggleButton Content="&#xf8ae;" FontFamily="Segoe Fluent Icons" x:Name="PauseButton" IsEnabled="False" Grid.Column="3" Width="100" Height="100" CornerRadius="50" HorizontalAlignment="Stretch" Tapped="ToggleButton_Tapped"  FontSize="28"/>
             </StackPanel>
-            
-            <StackPanel Orientation="Horizontal" Spacing="2" Margin="10,0,0,0">
-                <ToggleButton Content="&#xe7c8;" FontFamily="Segoe Fluent Icons" Grid.Column="1" Name="RecordButton" Tag="Recording" Width="239" Height="68" HorizontalAlignment="Stretch"  Tapped="StreamButton_Tapped"/>
-                <ToggleButton Content="&#xf8ae;" FontFamily="Segoe Fluent Icons" x:Name="PauseButton" IsEnabled="False" Grid.Column="3" Height="68" Width="239" HorizontalAlignment="Stretch" Tapped="ToggleButton_Tapped"/>
+            <StackPanel Orientation="Horizontal" Spacing="10" HorizontalAlignment="Center">
+                <ToggleButton Content="&#xef3b;" FontFamily="Segoe Fluent Icons" Grid.Column="1" Name="ToggleBuffer" Tag="Recording" Width="100" Height="100" CornerRadius="50" HorizontalAlignment="Stretch"  Tapped="ToggleBuffer_Tapped"  FontSize="28"/>
+                <Button Content="&#xe8b2;" FontFamily="Segoe Fluent Icons" x:Name="BufferSave" IsEnabled="False" Grid.Column="3" Width="100" Height="100" CornerRadius="50" HorizontalAlignment="Stretch" Tapped="BufferSave_Tapped"  FontSize="28"/>
+                <ToggleButton Content="&#xe722;" FontFamily="Segoe Fluent Icons" x:Name="CameraButton" Tag="OBS Virtual Camera" Grid.Column="1" Width="100" Height="100" CornerRadius="50" HorizontalAlignment="Stretch" Tapped="CameraButton_Tapped"  FontSize="28"/>
             </StackPanel>
-            <StackPanel Orientation="Horizontal" Spacing="2" Margin="10,0,0,0">
-                <ToggleButton Content="&#xef3b;" FontFamily="Segoe Fluent Icons" Grid.Column="1" Name="ToggleBuffer" Tag="Recording" Width="239" Height="68" HorizontalAlignment="Stretch"  Tapped="ToggleBuffer_Tapped"/>
-                <Button Content="&#xe8b2;" FontFamily="Segoe Fluent Icons" x:Name="BufferSave" IsEnabled="False" Grid.Column="3" Height="68" Width="239" HorizontalAlignment="Stretch" Tapped="BufferSave_Tapped"/>
-            </StackPanel>
-            <ToggleButton Content="&#xe722;" FontFamily="Segoe Fluent Icons" x:Name="CameraButton" Tag="OBS Virtual Camera" Grid.Column="1" Width="480" Height="68" HorizontalAlignment="Stretch" Tapped="CameraButton_Tapped"/>
         </StackPanel>
         <obsassets:OBSUnavailableOverlay x:Name="OBSError"/>
     </Grid>

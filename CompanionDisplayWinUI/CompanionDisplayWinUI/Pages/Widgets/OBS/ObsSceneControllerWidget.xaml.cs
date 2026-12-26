@@ -72,8 +72,8 @@ namespace CompanionDisplayWinUI
                     {
                         Grid grid = new()
                         {
-                            Width = 90,
-                            Height = 90
+                            Width = 100,
+                            Height = 100
                         };
                         TextBlock individualScene = new()
                         {

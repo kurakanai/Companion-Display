@@ -112,9 +112,9 @@
         </Setter>
         <Setter Property="Height" Value="280"/>
         <Setter Property="TextWrapping" Value="Wrap"/>
-        <Setter Property="FontSize" Value="36"/>
-        <Setter Property="FontFamily" Value="Freestyle Script"/>
-        <Setter Property="Margin" Value="10"/>
+        <Setter Property="FontSize" Value="20"/>
+        <Setter Property="FontWeight" Value="Bold"/>
+        <Setter Property="Margin" Value="30"/>
         <Setter Property="VerticalAlignment" Value="Stretch"/>
     </Style>
 

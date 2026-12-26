@@ -12,9 +12,8 @@ mc:Ignorable="d" Tag="OBSWidgets" Width="500" Height="300" CanDrag="False" Loade
     <Grid>
         <FlipView Background="Transparent">
             <Grid>
-                <TextBlock x:Uid="OBSStats" FontSize="36" Margin="10"/>
-                <ScrollViewer Margin="15,55,15,0">
-                    <StackPanel>
+                <ScrollViewer>
+                    <StackPanel Padding="30,75,30,0">
                         <Grid Height="35">
                             <TextBlock VerticalAlignment="Center" x:Uid="OBSFramesRendered" FontSize="20"/>
                             <TextBlock VerticalAlignment="Center" Text="-" HorizontalAlignment="Right" FontSize="20" x:Name="OBSRendered"/>
@@ -45,11 +44,12 @@ mc:Ignorable="d" Tag="OBSWidgets" Width="500" Height="300" CanDrag="False" Loade
                         </Grid>
                     </StackPanel>
                 </ScrollViewer>
+                <Rectangle Fill="{ThemeResource CustomAcrylicInAppLuminosity}" Grid.RowSpan="1" Height="60" Margin="10,10,10,0" VerticalAlignment="Top" Visibility="Visible" Grid.Row="0"  RadiusX="30" RadiusY="30"/>
+                <TextBlock x:Uid="OBSStats" FontWeight="Bold" Text="-" Margin="30,24,0,0" FontSize="30" Height="55" VerticalAlignment="Top"/>
             </Grid>
             <Grid>
-                <TextBlock x:Uid="OBSStreamInfo" FontSize="36" Margin="10"/>
-                <ScrollViewer Margin="10,55,10,0">
-                    <StackPanel>
+                <ScrollViewer>
+                    <StackPanel Padding="30,75,30,0">
                         <Grid Height="35">
                             <TextBlock VerticalAlignment="Center" x:Uid="OBSStreaming" FontSize="20"/>
                             <TextBlock VerticalAlignment="Center" Text="-" HorizontalAlignment="Right" FontSize="20" x:Name="StreamingStatus"/>
@@ -84,11 +84,12 @@ mc:Ignorable="d" Tag="OBSWidgets" Width="500" Height="300" CanDrag="False" Loade
                         </Grid>
                     </StackPanel>
                 </ScrollViewer>
+                <Rectangle Fill="{ThemeResource CustomAcrylicInAppLuminosity}" Grid.RowSpan="1" Height="60" Margin="10,10,10,0" VerticalAlignment="Top" Visibility="Visible" Grid.Row="0"  RadiusX="30" RadiusY="30"/>
+                <TextBlock x:Uid="OBSStreamInfo" FontWeight="Bold" Text="-" Margin="30,24,0,0" FontSize="30" Height="55" VerticalAlignment="Top"/>
             </Grid>
             <Grid>
-                <TextBlock x:Uid="OBSRecordingInfo" FontSize="36" Margin="10"/>
-                <ScrollViewer Margin="10,55,10,0">
-                    <StackPanel>
+                <ScrollViewer>
+                    <StackPanel Padding="30,75,30,0">
                         <Grid Height="35">
                             <TextBlock VerticalAlignment="Center" x:Uid="OBSRecording" FontSize="20"/>
                             <TextBlock VerticalAlignment="Center" Text="-" HorizontalAlignment="Right" FontSize="20" x:Name="RecordingStatus"/>
@@ -111,6 +112,8 @@ mc:Ignorable="d" Tag="OBSWidgets" Width="500" Height="300" CanDrag="False" Loade
                         </Grid>
                     </StackPanel>
                 </ScrollViewer>
+                <Rectangle Fill="{ThemeResource CustomAcrylicInAppLuminosity}" Grid.RowSpan="1" Height="60" Margin="10,10,10,0" VerticalAlignment="Top" Visibility="Visible" Grid.Row="0"  RadiusX="30" RadiusY="30"/>
+                <TextBlock x:Uid="OBSRecordingInfo" FontWeight="Bold" Text="-" Margin="30,24,0,0" FontSize="30" Height="55" VerticalAlignment="Top"/>
             </Grid>
         </FlipView>
         <obsassets:OBSUnavailableOverlay x:Name="OBSError"/>

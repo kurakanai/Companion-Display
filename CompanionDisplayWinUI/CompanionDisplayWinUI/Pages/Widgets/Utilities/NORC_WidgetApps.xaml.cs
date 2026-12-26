@@ -86,7 +86,7 @@ namespace CompanionDisplayWinUI.ClassImplementations.SharedPages
             MenuFlyoutItem[] flyoutRC =
             [
                 new(){ Text = AppStrings.widgetReplace, Name = senderElement.Name + "Replace" },
-                new(){ Text = AppStrings.widgetRefresh, Name = senderElement.Name + "Remove" },
+                new(){ Text = AppStrings.widgetRemove, Name = senderElement.Name + "Remove" },
             ];
             flyoutRC[0].Click += MenuFlyoutItem2_Click;
             flyoutRC[1].Click += MenuFlyoutItem4_Click;
@@ -177,14 +177,11 @@ namespace CompanionDisplayWinUI.ClassImplementations.SharedPages
             Grid grid = new()
             {
                 Name = "AppGrid" + i,
-                CornerRadius = new CornerRadius(8),
-                Height = 77,
-                Width = 77,
+                CornerRadius = new CornerRadius(30),
+                Height = 60,
+                Width = 60,
             };
-            Grid grid0 = new()
-            {
-                CornerRadius = new CornerRadius(8),
-            };
+            Grid grid0 = new();
             Microsoft.UI.Xaml.Controls.Image appIcon = new()
             {
                 Name = "App" + i + "Icon",

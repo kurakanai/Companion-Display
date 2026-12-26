@@ -10,9 +10,9 @@ namespace CompanionDisplayWinUI.ClassImplementations
             return new Button
             {
                 Name = name,
-                Height = 77,
-                Width = 77,
-                CornerRadius = new Microsoft.UI.Xaml.CornerRadius(8),
+                Height = 60,
+                Width = 60,
+                CornerRadius = new Microsoft.UI.Xaml.CornerRadius(30),
                 FontFamily = font,
                 Content = content,
                 FontSize = 32,

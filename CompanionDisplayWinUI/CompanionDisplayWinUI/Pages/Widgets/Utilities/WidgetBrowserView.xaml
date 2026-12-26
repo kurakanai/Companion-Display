@@ -17,19 +17,20 @@
                 </Grid>
             </ScrollView>
             <Grid>
-                <StackPanel Padding="10" Style="{StaticResource CompanionDisplayStackPanelPadding10}">
-                    <TextBox Style="{StaticResource CompanionDisplayAddressBarTextBox}" x:Uid="SearchInsertURL" x:Name="AddressBar" KeyDown="AddressBar_KeyDown"/>
-                    <StackPanel Style="{StaticResource CompanionDisplayStackPanelPadding10Horizontal}">
-                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Content="&#xe76b;" Tapped="Button_Click"/>
-                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Content="&#xe76c;" Tapped="Button_Click_1"/>
+                <StackPanel Padding="10" Style="{StaticResource CompanionDisplayStackPanelPadding10}" VerticalAlignment="Center" Spacing="5">
+                    <TextBox Width="330" Style="{StaticResource CompanionDisplaySearchTextBox}" CornerRadius="20" x:Uid="SearchInsertURL" x:Name="AddressBar" KeyDown="AddressBar_KeyDown"/>
+                    <StackPanel Style="{StaticResource CompanionDisplayStackPanelPadding10Horizontal}" HorizontalAlignment="Center">
+                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Width="100" Height="100" CornerRadius="50" FontSize="20" Content="&#xe76b;" Tapped="Button_Click"/>
+                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Width="100" Height="100" CornerRadius="50" FontSize="20" Content="&#xe76c;" Tapped="Button_Click_1"/>
+                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Width="100" Height="100" CornerRadius="50" FontSize="20" Content="&#xe72c;" Tapped="Button_Click_5"/>
                     </StackPanel>
                     <StackPanel Style="{StaticResource CompanionDisplayStackPanelPadding10Horizontal}">
-                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Content="&#xe72c;" Tapped="Button_Click_5"/>
-                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Content="&#xe80f;" Tapped="Button_Click_2"/>
+                        
                     </StackPanel>
-                    <StackPanel Style="{StaticResource CompanionDisplayStackPanelPadding10Horizontal}">
-                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Content="&#xe896;" Tapped="Button_Click_3"/>
-                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Content="&#xf738;" Tapped="Button_Click_4"/>
+                    <StackPanel Style="{StaticResource CompanionDisplayStackPanelPadding10Horizontal}" HorizontalAlignment="Center">
+                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Width="100" Height="100" CornerRadius="50" FontSize="20" Content="&#xe80f;" Tapped="Button_Click_2"/>
+                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Width="100" Height="100" CornerRadius="50" FontSize="20" Content="&#xe896;" Tapped="Button_Click_3"/>
+                        <Button Style="{StaticResource CompanionDisplaySmallBrowserButton}" Width="100" Height="100" CornerRadius="50" FontSize="20" Content="&#xf738;" Tapped="Button_Click_4"/>
                     </StackPanel>
                 </StackPanel>
             </Grid>

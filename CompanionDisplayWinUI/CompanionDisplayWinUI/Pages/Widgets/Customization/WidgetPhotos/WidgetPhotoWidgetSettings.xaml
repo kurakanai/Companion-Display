@@ -11,19 +11,22 @@
     <Grid>
         
         <Grid>
-            <TextBlock Text="Photo Gallery Settings" Width="480" Height="30" FontSize="20" Margin="10" VerticalAlignment="Top"/>
-            <GridView SelectionMode="None" CanDrag="False" Margin="10,45,10,105">
-                <TextBox Name="DirectoryTextBox" Height="45" Width="480" VerticalAlignment="Top" x:Uid="DirectoryPlaceholder" Padding="12"/>
-                <Button Height="45" Width="480" x:Uid="SelectFileBtn" Click="Button_Click_2"/>
-                <Button Height="45" Width="480" x:Uid="SelectFolderBtn" Click="Button_Click_3"/>
-                <Grid HorizontalAlignment="Stretch" Width="490">
-                    <TextBlock HorizontalAlignment="Left" x:Uid="SmartFlip" Margin="10,0" VerticalAlignment="Center"/>
-                    <ToggleSwitch Name="SmartFlipToggle" HorizontalAlignment="Right" VerticalAlignment="Center" OffContent="" OnContent="" IsOn="False" Toggled="SmartFlipToggle_Toggled" Margin="0,0,-90,0"/>
+            <TextBlock Text="Photo Gallery Settings" FontWeight="Bold" Width="480" Height="30" FontSize="20" Margin="25,25,0,0" VerticalAlignment="Top"/>
+            <StackPanel HorizontalAlignment="Center" CanDrag="False" Padding="10,65,10,115" Spacing="5">
+                <TextBox Width="440" Name="DirectoryTextBox" Height="50" Style="{StaticResource CompanionDisplayAddressBarTextBox}" x:Uid="DirectoryPlaceholder" CornerRadius="25" Padding="20,15,0,0" BorderThickness="0"/>
+                <StackPanel Orientation="Horizontal" Spacing="2">
+                    <Button Height="50" Width="220" x:Uid="SelectFileBtn" Click="Button_Click_2" CornerRadius="25"/>
+                    <Button Height="50" Width="220" x:Uid="SelectFolderBtn" Click="Button_Click_3" CornerRadius="25"/>
+                </StackPanel>
+                
+                <Grid HorizontalAlignment="Stretch" Width="440">
+                    <TextBlock HorizontalAlignment="Left" Width="400" x:Uid="SmartFlip"  VerticalAlignment="Center"/>
+                    <ToggleSwitch Name="SmartFlipToggle" HorizontalAlignment="Right" VerticalAlignment="Center" OffContent="" OnContent="" IsOn="False" Toggled="SmartFlipToggle_Toggled" Margin="200,0,-110,0"/>
                 </Grid>
-            </GridView>
-            <StackPanel Padding="10" VerticalAlignment="Bottom" Spacing="2">
-                <Button Height="45" Width="480" VerticalAlignment="Top" x:Uid="CancelBtn" FontSize="16" CornerRadius="8" Style="{StaticResource AccentButtonStyle}" Click="Button_Click"/>
-                <Button Height="45" Width="480" VerticalAlignment="Top" x:Uid="SaveBtn" FontSize="16" CornerRadius="8" Style="{StaticResource AccentButtonStyle}" Click="Button_Click_1"/>
+            </StackPanel>
+            <StackPanel Padding="0,0,0,30" VerticalAlignment="Bottom" Spacing="2" HorizontalAlignment="Center" Orientation="Horizontal">
+                <Button Height="50" Width="220" VerticalAlignment="Top" x:Uid="CancelBtn" FontSize="16" CornerRadius="25" Click="Button_Click"/>
+                <Button Height="50" Width="220" VerticalAlignment="Top" x:Uid="SaveBtn" FontSize="16" CornerRadius="25" Click="Button_Click_1"/>
             </StackPanel>
 
         </Grid>
