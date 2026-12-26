@@ -9,10 +9,10 @@
     mc:Ignorable="d" Height="300" Width="500" Tag="UtilWidgets">
     <Grid>
         <Grid.RowDefinitions>
-            <RowDefinition Height="35"/>
+            <RowDefinition Height="45"/>
             <RowDefinition/>
         </Grid.RowDefinitions>
-        <DropDownButton CornerRadius="15" Margin="5,5,5,0" Name="CurrentDevice" HorizontalContentAlignment="Left" HorizontalAlignment="Stretch" x:Uid="SelectAudioDevice">
+        <DropDownButton CornerRadius="15" Margin="15,15,15,0" Name="CurrentDevice" HorizontalContentAlignment="Left" HorizontalAlignment="Stretch" x:Uid="SelectAudioDevice" FontWeight="Bold">
             <DropDownButton.Flyout>
                 <MenuFlyout x:Name="ListOfDevices" Placement="Bottom">
                 </MenuFlyout>

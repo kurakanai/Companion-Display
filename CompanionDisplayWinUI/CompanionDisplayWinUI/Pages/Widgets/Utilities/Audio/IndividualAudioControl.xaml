@@ -9,7 +9,7 @@
     Loaded="Page_Loaded" Unloaded="Page_Unloaded"
     mc:Ignorable="d">
 
-    <StackPanel Name="GridMain" Margin="10,30,0,0">
+    <StackPanel Name="GridMain" Margin="10,20,0,0">
         <Slider HorizontalAlignment="Center" TickFrequency="10" TickPlacement="Outside" Height="150"  VerticalAlignment="Center" Name="Volume" Orientation="Vertical" ValueChanged="Volume_ValueChanged" ManipulationStarting="Volume_ManipulationStarting" ManipulationCompleted="Volume_ManipulationCompleted" ManipulationMode="All"/>
         <Grid>
             <Image Height="30" Width="30" HorizontalAlignment="Center" Margin="10" Name="ProcessImage" Tapped="SysIcon_Tapped"/>
