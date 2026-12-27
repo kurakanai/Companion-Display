@@ -8,10 +8,10 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d" Loaded="Page_Loaded">
     <Grid>
-        <ScrollViewer Name="MainScroll" Padding="10,0,10,0">
-            <StackPanel Style="{StaticResource CompanionDisplayStackPanelFullPage}">
-                <TextBlock x:Uid="Settings" Style="{StaticResource CompanionDisplayTitleTextBlock}"/>
-                <Expander Style="{StaticResource CompanionDisplayDefaultExpander}" x:Uid="ThemeHeader">
+        
+        <ScrollViewer Name="MainScroll">
+            <StackPanel Style="{StaticResource CompanionDisplayStackPanelFullPage}" Margin="10,100,10,0">
+                <Expander Style="{StaticResource CompanionDisplayDefaultExpander}" x:Uid="ThemeHeader" >
                     <StackPanel Style="{StaticResource CompanionDisplayStackPanelSettings}">
                         <Grid>
                             <TextBlock x:Uid="ColorScheme" Style="{StaticResource CompanionDisplayVerticalCenterTextBlock}"/>
@@ -32,7 +32,7 @@
                             <StackPanel>
                                 <Expander x:Uid="CustomColorHeader" Style="{StaticResource CompanionDisplayExpanderColorPicker}">
                                     <StackPanel>
-                                        <ColorPicker Name="AccentColorPicker"/>
+                                        <ColorPicker Name="AccentColorPicker" CornerRadius="30"/>
                                         <Button x:Uid="SaveBtn" Style="{StaticResource CompanionDisplayAccentButtonStretch}" Click="Button_Click"/>
                                     </StackPanel>
                                 </Expander>
@@ -56,8 +56,8 @@
                             <StackPanel Style="{StaticResource CompanionDisplayStackPanelPadding10Stretch}">
                                 <Grid>
                                     <TextBlock x:Uid="BackgroundImage" Style="{StaticResource CompanionDisplayVerticalCenterTextBlock}"/>
-                                    <StackPanel Style="{StaticResource CompanionDisplayStackPanelHorizontal}">
-                                        <TextBox Style="{StaticResource CompanionDisplayTextBoxSettings}" Name="BackgroundLink" Width="300" x:Uid="BackgroundLink" LostFocus="BackgroundLink_LostFocus"/>
+                                    <StackPanel Style="{StaticResource CompanionDisplayStackPanelHorizontal}" Spacing="5">
+                                        <TextBox Style="{StaticResource CompanionDisplayTextBoxSettings}" BorderThickness="0" CornerRadius="20" Padding="15,10,0,0" Name="BackgroundLink" Width="300" x:Uid="BackgroundLink" LostFocus="BackgroundLink_LostFocus"/>
                                         <Button x:Uid="SelectImage" Style="{StaticResource CompanionDisplayAccentButtonRight}" Click="Button_Click_1"/>
                                     </StackPanel>
                                 </Grid>
@@ -67,7 +67,7 @@
                                 </Grid>
                                 <Expander x:Uid="CustomColorHeader" Style="{StaticResource CompanionDisplayExpanderColorPicker}">
                                     <StackPanel>
-                                        <ColorPicker Name="BackgroundColorPicker"/>
+                                        <ColorPicker Name="BackgroundColorPicker" CornerRadius="30"/>
                                         <Button x:Uid="SaveBtn" Style="{StaticResource CompanionDisplayAccentButtonStretch}" Click="Button_Click_4"/>
                                     </StackPanel>
                                 </Expander>
@@ -119,7 +119,7 @@
                     <StackPanel Style="{StaticResource CompanionDisplayStackPanelSettings}">
                         <Grid>
                             <TextBlock x:Uid="SearchEngine" Style="{StaticResource CompanionDisplayVerticalCenterTextBlock}"/>
-                            <TextBox Name="SearchEngineCust" Width="300" Style="{StaticResource CompanionDisplayTextBoxSettings}" TextChanged="SearchEngineCust_TextChanged" PlaceholderText="https://www.google.com/"/>
+                            <TextBox Name="SearchEngineCust" BorderThickness="0" CornerRadius="20"  Width="300" Padding="15,7,0,0"  Style="{StaticResource CompanionDisplayTextBoxSettings}" TextChanged="SearchEngineCust_TextChanged" PlaceholderText="https://www.google.com/"/>
                         </Grid>
                         <Grid>
                             <TextBlock x:Uid="NewTabBehavior" Style="{StaticResource CompanionDisplayVerticalCenterTextBlock}"/>
@@ -135,7 +135,7 @@
                     <StackPanel Style="{StaticResource CompanionDisplayStackPanelSettings}">
                         <Grid>
                             <TextBlock x:Uid="MusicPlayerSelectedHeader" Style="{StaticResource CompanionDisplayVerticalCenterTextBlock}"/>
-                            <TextBox Name="MusicPlayerSelectedCust" Width="300" Style="{StaticResource CompanionDisplayTextBoxSettings}" TextChanged="MusicPlayerSelectedCust_TextChanged" PlaceholderText="https://open.spotify.com/"/>
+                            <TextBox Name="MusicPlayerSelectedCust" Width="300" BorderThickness="0" CornerRadius="20"  Padding="15,7,0,0" Style="{StaticResource CompanionDisplayTextBoxSettings}" TextChanged="MusicPlayerSelectedCust_TextChanged" PlaceholderText="https://open.spotify.com/"/>
                         </Grid>
                     </StackPanel>
                 </Expander>
@@ -154,8 +154,8 @@
                         <Expander x:Uid="ConnectionDetailsHeader" Style="{StaticResource CompanionDisplayDefaultExpander}">
                             <StackPanel Style="{StaticResource CompanionDisplayStackPanelSettings}">
                                 <TextBlock x:Name="OBSStatus" x:Uid="OBSStatus" Style="{StaticResource CompanionDisplayVerticalCenterTextBlock}"/>
-                                <TextBox x:Name="OBSIP" PlaceholderText="ws://127.0.0.1:4455" TextChanged="OBSIP_TextChanged" Style="{StaticResource CompanionDisplayTextBoxSettings}" HorizontalAlignment="Stretch"/>
-                                <PasswordBox x:Name="OBSPass" x:Uid="OBSPass" PasswordChanged="OBSPass_PasswordChanged" Style="{StaticResource CompanionDisplayPasswordBoxSettings}"/>
+                                <TextBox x:Name="OBSIP" BorderThickness="0" CornerRadius="20"  Padding="15,7,0,0" PlaceholderText="ws://127.0.0.1:4455" TextChanged="OBSIP_TextChanged" Style="{StaticResource CompanionDisplayTextBoxSettings}" HorizontalAlignment="Stretch"/>
+                                <PasswordBox x:Name="OBSPass" BorderThickness="0" CornerRadius="20"  Padding="15,7,0,0" x:Uid="OBSPass" PasswordChanged="OBSPass_PasswordChanged" Style="{StaticResource CompanionDisplayPasswordBoxSettings}"/>
                             </StackPanel>
                         </Expander>
                     </StackPanel>
@@ -184,7 +184,7 @@
                         </Grid>
                         <Expander x:Uid="CustomColorHeader" Style="{StaticResource CompanionDisplayExpanderColorPicker}">
                             <StackPanel>
-                                <ColorPicker Name="SleepModeColor"/>
+                                <ColorPicker Name="SleepModeColor" CornerRadius="30"/>
                                 <Button x:Uid="SaveBtn" Style="{StaticResource CompanionDisplayAccentButtonStretch}" Click="Button_Click_5"/>
                             </StackPanel>
                         </Expander>
@@ -208,8 +208,8 @@
                         </Grid>
                         <Grid>
                             <TextBlock x:Uid="Update" Style="{StaticResource CompanionDisplayVerticalCenterTextBlock}"/>
-                            <StackPanel Style="{StaticResource CompanionDisplayStackPanelHorizontal}">
-                                <HyperlinkButton Name="UpdateLocalBtn" x:Uid="UpdateLocalBtn" Click="Button_Click_6" Style="{StaticResource CompanionDisplayHyperlinkButtonSettings}"/>
+                            <StackPanel Style="{StaticResource CompanionDisplayStackPanelHorizontal}" Spacing="5">
+                                <HyperlinkButton Name="UpdateLocalBtn" x:Uid="UpdateLocalBtn" Click="Button_Click_6" Padding="6" CornerRadius="15" Style="{StaticResource CompanionDisplayHyperlinkButtonSettings}"/>
                                 <Button Name="UpdateBtn" IsEnabled="False" x:Uid="CheckingUpdates" Style="{StaticResource CompanionDisplayAccentButtonRight}" Click="Button_Click_3"/>
                             </StackPanel>
                         </Grid>
@@ -228,14 +228,16 @@
                         <Grid>
                             <TextBlock x:Uid="YAGdev" Style="{StaticResource CompanionDisplayVerticalCenterTextBlock}"/>
                             <StackPanel Style="{StaticResource CompanionDisplayStackPanelHorizontal}">
-                                <HyperlinkButton x:Uid="Donate" Click="HyperlinkButton_Click" Style="{StaticResource CompanionDisplayHyperlinkButtonSettings}"/>
-                                <HyperlinkButton Content="GitHub" Click="Button_Click_2" Style="{StaticResource CompanionDisplayHyperlinkButtonSettings}"/>
+                                <HyperlinkButton x:Uid="Donate" Padding="6" CornerRadius="15"  Click="HyperlinkButton_Click" Style="{StaticResource CompanionDisplayHyperlinkButtonSettings}"/>
+                                <HyperlinkButton Content="GitHub" Padding="6" CornerRadius="15"  Click="Button_Click_2" Style="{StaticResource CompanionDisplayHyperlinkButtonSettings}"/>
                             </StackPanel>
                         </Grid>
                     </StackPanel>
                 </Expander>
             </StackPanel>
         </ScrollViewer>
+        <Rectangle Name="ImageOptionalBlur" Fill="{ThemeResource CustomAcrylicInAppLuminosity}" Grid.RowSpan="1" Height="60" Margin="10,50,10,0" VerticalAlignment="Top" Visibility="Visible" Grid.Row="0"  RadiusX="30" RadiusY="30"/>
+        <TextBlock x:Uid="Settings" FontWeight="Bold" Text="-" Margin="30,58,0,0" FontSize="30" Height="55" VerticalAlignment="Top"/>
         <Grid Name="BackupGrid" Style="{StaticResource CompanionDisplayBackupGrid}">
             <Rectangle Style="{StaticResource CompanionDisplayImageOptionalBlurRectangleFullScreen}"/>
             <TextBlock x:Uid="BackupTransferBanner" Style="{StaticResource CompanionDisplayBackupTextBlock}"/>

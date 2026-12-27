@@ -7,22 +7,17 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d"
+    Background="{StaticResource CustomAcrylicInAppLuminosity}"
     Height="300" Width="500">
-
     <Grid>
-        <Grid>
-            <Image Name="BackgroundImage" Style="{StaticResource CompanionDisplayBackgroundImage}" Source="https://i.imgur.com/z7C10ZG.gif"/>
-            <Rectangle Name="ImageOptionalBlur" Fill="{ThemeResource CustomAcrylicInAppLuminosity}"/>
-            <TextBlock Name="VersionName" Style="{StaticResource CompanionDisplayTitleTextBlock}" Margin="10"/>
-            <GridView Style="{StaticResource CompanionDisplayGridViewNonDraggable}" Margin="10,43,10,41">
-                <StackPanel Spacing="5" Width="480">
-                    <TextBlock x:Uid="Changelog" FontSize="22"/>
-                    <TextBlock Name="ChangelogBlock" Style="{StaticResource CompanionDisplayBaseText}" TextWrapping="Wrap" Text="-"/>
-                </StackPanel>
-            </GridView>
-            <StackPanel Padding="10" VerticalAlignment="Bottom">
-                <Button Name="UpdateBtn" x:Uid="UpdateBtn" Style="{StaticResource CompanionDisplayAccentButtonStretch}" Click="Button_Click"/>
+        <ScrollViewer>
+            <StackPanel Padding="30,80,30,90">
+                <TextBlock x:Uid="Changelog" FontSize="22"/>
+                <TextBlock Name="ChangelogBlock" Style="{StaticResource CompanionDisplayBaseText}" TextWrapping="Wrap" Text="-"/>
             </StackPanel>
-        </Grid>
+        </ScrollViewer>
+        <Rectangle Name="ImageOptionalBlur" Fill="{ThemeResource CustomAcrylicInAppLuminosity}" Grid.RowSpan="1" Height="60" Margin="10,10,10,0" VerticalAlignment="Top" Visibility="Visible" Grid.Row="0"  RadiusX="30" RadiusY="30"/>
+        <TextBlock Name="VersionName" FontWeight="Bold" Text="-" Margin="30,24,0,0" FontSize="30" Height="55" VerticalAlignment="Top"/>
+        <Button Name="UpdateBtn" x:Uid="UpdateBtn" Style="{StaticResource CompanionDisplayAccentButtonStretch}" Click="Button_Click" VerticalAlignment="Bottom" Margin="20,0,20,20" CornerRadius="25" FontWeight="Bold" Height="50"/>
     </Grid>
 </Page>

@@ -11,15 +11,15 @@
             <Grid Height="300">
                 <StackPanel Spacing="5" VerticalAlignment="Center">
                     <Image Name="AppIconImg" Source="https://i.imgur.com/EXoHTmI.png" Height="100" Margin="0,-10,0,0"/>
-                    <TextBlock x:Uid="CompanionDisplayWelcome" FontSize="24" HorizontalAlignment="Center"/>
+                    <TextBlock x:Uid="CompanionDisplayWelcome" FontSize="24" HorizontalAlignment="Center" FontWeight="Bold"/>
                     <TextBlock x:Uid="GetStarted" FontSize="18" HorizontalAlignment="Center" Opacity="0.8"/>
                 </StackPanel>
             </Grid>
             <Grid Height="300">
                 <StackPanel Spacing="5" VerticalAlignment="Center">
-                    <Button HorizontalAlignment="Center" x:Uid="GetStartedSetup" Height="50" Width="250" Background="{ThemeResource AccentAAFillColorDefaultBrush}" Tapped="Button_Tapped" CornerRadius="8"/>
-                    <HyperlinkButton x:Uid="SkipSetup" HorizontalAlignment="Center" Width="250" Foreground="{ThemeResource TextFillColorPrimary}" Opacity="0.8" Tapped="HyperlinkButton_Tapped" CornerRadius="8"/>
-                    <HyperlinkButton x:Uid="RestoreBackupSetup" HorizontalAlignment="Center" Width="250" Foreground="{ThemeResource TextFillColorPrimary}" Opacity="0.8" Tapped="HyperlinkButton_Tapped_1" CornerRadius="8"/>
+                    <Button HorizontalAlignment="Center" x:Uid="GetStartedSetup" Height="50" Width="250" Background="{ThemeResource AccentAAFillColorDefaultBrush}" Tapped="Button_Tapped" CornerRadius="25" FontWeight="Bold"/>
+                    <HyperlinkButton x:Uid="SkipSetup" HorizontalAlignment="Center" Width="250" Foreground="{ThemeResource TextFillColorPrimary}" Opacity="0.8" Tapped="HyperlinkButton_Tapped" CornerRadius="15"/>
+                    <HyperlinkButton x:Uid="RestoreBackupSetup" HorizontalAlignment="Center" Width="250" Foreground="{ThemeResource TextFillColorPrimary}" Opacity="0.8" Tapped="HyperlinkButton_Tapped_1" CornerRadius="15"/>
                     <TextBlock x:Uid="SetupLater" Opacity="0.6" HorizontalAlignment="Center"/>
                 </StackPanel>
             </Grid>
