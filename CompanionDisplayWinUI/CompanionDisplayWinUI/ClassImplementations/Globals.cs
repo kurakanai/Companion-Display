@@ -7,88 +7,53 @@ namespace CompanionDisplayWinUI.ClassImplementations
 {
     static class Globals
     {
-        // Runtime variables
-        public static bool IsAdmin = false;
-        public static string Version = "27.1";
-        public static ObsControls obsControls = new();
-        public static SleepTimer sleepTimer = new();
-        public static ServerComponent serverComponent = new();
-        public static CoreWebView2 CoreWebView2 = null;
-        public static string UpdateZip = "https://github.com/kurakanai/Companion-Display/releases/latest/download/release.zip";
-        public static string UpdateZipSig = "https://github.com/kurakanai/Companion-Display/releases/latest/download/release.zip.sig";
-        public static string UpdateString = "https://github.com/kurakanai/Companion-Display/releases/latest/download/release.txt";
-        public static string UpdateZipBeta = "https://github.com/kurakanai/Companion-Display/releases/download/prerelease_latest/release.zip";
-        public static string UpdateZipSigBeta = "https://github.com/kurakanai/Companion-Display/releases/download/prerelease_latest/release.zip.sig";
-        public static string UpdateStringBeta = "https://github.com/kurakanai/Companion-Display/releases/download/prerelease_latest/release.txt";
-        public static string PublicKeyPem = """
+        // Base variables
+        public readonly static string Version = "27.1";
+        public readonly static string UpdateZip = "https://github.com/kurakanai/Companion-Display/releases/latest/download/release.zip";
+        public readonly static string UpdateZipSig = "https://github.com/kurakanai/Companion-Display/releases/latest/download/release.zip.sig";
+        public readonly static string UpdateString = "https://github.com/kurakanai/Companion-Display/releases/latest/download/release.txt";
+        public readonly static string UpdateZipBeta = "https://github.com/kurakanai/Companion-Display/releases/download/prerelease_latest/release.zip";
+        public readonly static string UpdateZipSigBeta = "https://github.com/kurakanai/Companion-Display/releases/download/prerelease_latest/release.zip.sig";
+        public readonly static string UpdateStringBeta = "https://github.com/kurakanai/Companion-Display/releases/download/prerelease_latest/release.txt";
+        public readonly static string PublicKeyPem = """
         -----BEGIN PUBLIC KEY-----
         MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEVsK3QUj2Dpn6mS9YINAZ5O7S5PH4
         Fpz0T6leOyqjxhIXWZ5SpoP7UfTti7qJLOBx5x/2Hfa0EVRP75fQ6akr3Q==
         -----END PUBLIC KEY-----
         """;
-        public static string DiscordID = "1155340829485961277";
-        public static string obsIP = "ws://127.0.0.1:4455";
-        public static string obsPass = "";
-        public static string SongID = "";
-        public static bool ClearTab = false;
-        public static bool StartedPlayer = false;
-        public static bool IsAllApps = false;
-        public static bool InjectedCustomAccent = false;
-        public static bool ImageFailed = false;
+        public readonly static string DiscordID = "1155340829485961277";
+        // Runtime variables
+        public static bool IsAdmin = false;
+        public static ObsControls obsControls = new();
+        public static SleepTimer sleepTimer = new();
+        public static ServerComponent serverComponent = new();
+        public static CoreWebView2 CoreWebView2 = null;
+        public static string obsIP = "ws://127.0.0.1:4455", obsPass = "";
+        public static bool ClearTab = false, StartedPlayer = false, IsAllApps = false, InjectedCustomAccent = false, ImageFailed = false,
+        injectedSizeChangeEvent = false;
         public static IHardware CurrentHW;
         public static TimeAPI publicTimeViewModel = new();
         public static int PiPAmount = 0;
-        public static bool injectedSizeChangeEvent = false;
-
         // App config files
-        public static string RefreshTokenPath = "Config/RefreshToken.crlh";
-        public static string RefreshToken2Path = "Config/RefreshToken2.crlh";
-        public static string MediaConfigFile = "Config/MediaConfig.crlh";
-        public static string TimeConfigFile = "Config/TimeConfig.crlh";
-        public static string TimeConfigFileQS = "Config/TimeConfigQS.crlh";
-        public static string PhotoConfigFile = "Config/PhotoConfig.crlh";
-        public static string OBSConfigFile = "Config/OBSSettings.crlh";
-        public static string MusicSettingsFile = "Config/PlayerSettings.crlh";
-        public static string WidgetOrderFile = "Config/WidgetOrder.crlh";
-        public static string BlackBoxFile = "Config/BlackBox.crlh";
+        public readonly static string MediaConfigFile = "Config/MediaConfig.crlh", TimeConfigFile = "Config/TimeConfig.crlh",
+        TimeConfigFileQS = "Config/TimeConfigQS.crlh", PhotoConfigFile = "Config/PhotoConfig.crlh",
+        OBSConfigFile = "Config/OBSSettings.crlh", MusicSettingsFile = "Config/PlayerSettings.crlh",
+        WidgetOrderFile = "Config/WidgetOrder.crlh", BlackBoxFile = "Config/BlackBox.crlh";
 
         // Loaded Configs
-        public static int ColorSchemeSelect = 0;
-        public static int ColorSchemeSelectAccentR = 0;
-        public static int ColorSchemeSelectAccentG = 0;
-        public static int ColorSchemeSelectAccentB = 0;
-        public static int BackgroundColorR = 0;
-        public static int BackgroundColorG = 0;
-        public static int BackgroundColorB = 0;
-        public static int InjectCustomAccent = 0;
-        public static int Backdrop = 0;
-        public static string BackgroundLink = "";
-        public static string Wallpaper = "";
-        public static string FontFamily = "";
-        public static bool Blur = true;
-        public static bool StealFocus = false;
-        public static bool IgnoreUpdates = false;
-        public static bool IsUpdateAvailable = false;
-        public static bool SmartFlipToggle = false;
-        public static bool IsBetaProgram = false;
-        public static bool HideAddButton = false;
-        public static bool LaunchOnStartup = false;
-        public static bool LockLayout = false;
+        public static int ColorSchemeSelect = 0, ColorSchemeSelectAccentR = 0, ColorSchemeSelectAccentG = 0, ColorSchemeSelectAccentB = 0,
+        BackgroundColorR = 0, BackgroundColorG = 0, BackgroundColorB = 0,
+        InjectCustomAccent = 0, Backdrop = 0;
+        public static string BackgroundLink = "", Wallpaper = "",
+        FontFamily = "";
+        public static bool Blur = true, StealFocus = false, IgnoreUpdates = false, IsUpdateAvailable = false, SmartFlipToggle = false,
+        IsBetaProgram = false, HideAddButton = false, LaunchOnStartup = false, LockLayout = false, OverrideColor = false,
+        enableUISounds = false;
         public static double sleepModeOpacity = 10;
-        public static bool OverrideColor = false;
-        public static int SleepColorR = 0;
-        public static int SleepColorG = 0;
-        public static int SleepColorB = 0;
-        public static int NewTabBehavior = 0;
-        public static bool enableUISounds = false;
-        public static Uri SearchEngine = new("https://www.google.com");
-        public static Uri MusicProvider = new("https://open.spotify.com");
-
-        public static bool triggerSetup = true;
-        public static bool useLessDemandingEffects = false;
-        public static bool use12HourClock = false;
-        public static bool showPromo = true;
-        public static bool disableDiscord = false;
+        public static int SleepColorR = 0, SleepColorG = 0, SleepColorB = 0, NewTabBehavior = 0;
+        public static Uri SearchEngine = new("https://www.google.com"), MusicProvider = new("https://open.spotify.com");
+        public static bool triggerSetup = true, useLessDemandingEffects = false, use12HourClock = false, 
+        showPromo = true, disableDiscord = false;
         public static float scale = 1.0f;
     }
 }

@@ -11,8 +11,8 @@
     <Grid HorizontalAlignment="Stretch" x:Name="OBSError" VerticalAlignment="Stretch">
         <Rectangle Fill="{ThemeResource CustomAcrylicInAppLuminosity}" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
         <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Spacing="10">
-            <TextBlock x:Uid="OBSDisconnected" HorizontalAlignment="Center" FontSize="36" Opacity="0.5"/>
-            <Button x:Name="ReconnectBtn" x:Uid="ReconnectOBS1" HorizontalAlignment="Center" Tapped="Button_Tapped"/>
+            <TextBlock x:Uid="OBSDisconnected" HorizontalAlignment="Center" FontSize="28" FontWeight="Bold" Opacity="0.5"/>
+            <Button x:Name="ReconnectBtn" x:Uid="ReconnectOBS1" HorizontalAlignment="Center" Tapped="Button_Tapped" CornerRadius="15"/>
         </StackPanel>
     </Grid>
 

@@ -1,7 +1,6 @@
 ﻿using CompanionDisplayWinUI.API.PerformanceHelpers;
 using CompanionDisplayWinUI.ClassImplementations;
 using CompanionDisplayWinUI.Objects;
-using Microsoft.UI.Xaml;
 using Newtonsoft.Json.Linq;
 using System;
 using System.Collections.Concurrent;

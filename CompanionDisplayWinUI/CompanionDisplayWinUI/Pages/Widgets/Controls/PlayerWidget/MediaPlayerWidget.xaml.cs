@@ -1,6 +1,5 @@
 using CompanionDisplayWinUI.API;
 using CompanionDisplayWinUI.ClassImplementations;
-using CompanionDisplayWinUI.Objects;
 using CoreAudio;
 using Microsoft.UI.Text;
 using Microsoft.UI.Xaml;
@@ -73,7 +72,7 @@ namespace CompanionDisplayWinUI
                         TextBlock textBlock = new()
                         {
                             Text = AppStrings.mediaNoLyrics,
-                            FontSize = 36,
+                            FontSize = 28,
                             TextWrapping = TextWrapping.WrapWholeWords
                         };
                         LyricsList.Children.Add(textBlock);
@@ -388,6 +387,7 @@ namespace CompanionDisplayWinUI
                     SongTitle.Text = MusicAPI.currentSong.title;
                     AlbumName.Text = MusicAPI.currentSong.album;
                     SongInfo.Text = MusicAPI.BuildDetails();
+                    UpdateCover();
                 }
                 catch { }
             });

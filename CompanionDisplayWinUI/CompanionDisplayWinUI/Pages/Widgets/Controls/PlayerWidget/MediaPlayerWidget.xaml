@@ -56,7 +56,7 @@
             
             <Grid>
                 <ScrollView>
-                    <StackPanel x:Name="LyricsList" Padding="10,10,10,120"/>
+                    <StackPanel x:Name="LyricsList" Padding="30,30,10,120"/>
                 </ScrollView>
                 <ToggleButton Grid.Row="2" Content="&#xece7;" Checked="ToggleButton_Checked" Unchecked="ToggleButton_Unchecked" Style="{StaticResource CompanionDisplayToggleButtonIconLyricsView}" Margin="0,0,10,0"/>
                 <Rectangle Fill="{ThemeResource CustomAcrylicInAppLuminosityAlwaysTransparent}" Height="120" RadiusX="8" RadiusY="8" VerticalAlignment="Bottom"/>

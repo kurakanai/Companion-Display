@@ -1,10 +1,7 @@
 ﻿using CompanionDisplayWinUI.API;
 using CompanionDisplayWinUI.ClassImplementations;
-using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Media;
-using Microsoft.UI.Xaml.Media.Imaging;
 using System;
-using System.Threading;
 using Windows.Media.Control;
 using static CompanionDisplayWinUI.MediaPlayerWidget;
 

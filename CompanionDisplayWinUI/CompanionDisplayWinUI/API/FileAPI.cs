@@ -69,7 +69,6 @@ namespace CompanionDisplayWinUI.API
                 File.Delete(filepath);
             }
         }
-        // Yes, the native function exists but it shits itself when one of the files can't be deleted.
         public static void DeleteDirectoryRecursive(string path)
         {
             try

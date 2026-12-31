@@ -59,7 +59,7 @@
                 </Grid>
                 <Grid Margin="350,-190,0,0" Width="132" Height="132" CornerRadius="35">
                     <Rectangle HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Fill="{ThemeResource SystemBaseLowColor}" Opacity="0.3" />
-                    <Image x:Name="Album" Height="50" Stretch="Fill" VerticalAlignment="Top" HorizontalAlignment="Left" Opacity="0.2" Width="500" />
+                    <Image x:Name="Album"  Stretch="Fill" VerticalAlignment="Stretch" HorizontalAlignment="Stretch" Opacity="0.2" />
                     <Rectangle Fill="{ThemeResource CustomAcrylicInAppLuminosity}" Grid.RowSpan="2"/>
                     <StackPanel VerticalAlignment="Center" Spacing="5">
                         <Grid CornerRadius="8" Height="35" Width="35" HorizontalAlignment="Center" >

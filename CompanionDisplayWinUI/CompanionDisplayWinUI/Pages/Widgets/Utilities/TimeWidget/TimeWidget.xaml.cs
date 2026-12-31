@@ -42,7 +42,12 @@ namespace CompanionDisplayWinUI
             {
                 try
                 {
-                    SongTitle.Text = songObject.title;
+                    if(songObject.title.Length > 14){
+                        SongTitle.Text = songObject.title[..13] + "...";
+                    }
+                    else{
+                        SongTitle.Text = songObject.title;
+                    }
                     Album.Source = songObject.albumCover;
                     Album2.Source = Album.Source;
                 }

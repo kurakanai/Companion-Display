@@ -27,8 +27,6 @@ namespace CompanionDisplayWinUI.API
                 {
                     string zipUrl = Globals.IsBetaProgram ? Globals.UpdateZipBeta : Globals.UpdateZip;
                     string sigUrl = Globals.IsBetaProgram ? Globals.UpdateZipSigBeta : Globals.UpdateZipSig;
-
-                    // 1. Download both the archive and detached signature into the restricted staging folder
                     await DownloadFileAsync(zipUrl, stagedZipPath);
                     await DownloadFileAsync(sigUrl, stagedSigPath);
                     if (!VerifySignature(stagedZipPath, stagedSigPath))
@@ -50,8 +48,6 @@ namespace CompanionDisplayWinUI.API
 
                     if (selectedFiles == null || selectedFiles.Length == 0 || string.IsNullOrWhiteSpace(selectedFiles[0]))
                         return;
-
-                    // Copy user-selected local zip into staging (avoids CMD command injection via filename)
                     File.Copy(selectedFiles[0], stagedZipPath, overwrite: true);
                 }
                 string targetZipPath = Path.Combine(appDir, "release.zip");
@@ -60,7 +56,6 @@ namespace CompanionDisplayWinUI.API
             }
             finally
             {
-                // Always clean up staging artifacts
                 try
                 {
                     if (Directory.Exists(stagingDir))
@@ -116,34 +111,6 @@ namespace CompanionDisplayWinUI.API
                 "start \"\" CompanionDisplayWinUI.exe";
             CommandAPI.PerformCMDCommand(swapCommand);
         }
-        //public async static void PerformUpdate(bool downloadUpdate)
-        //{
-        //    string updatePath = string.Empty;
-        //    if (downloadUpdate)
-        //    {
-        //        updatePath = "release.zip";
-        //        string chosenPath = Globals.UpdateZip;
-        //        if (Globals.IsBetaProgram)
-        //        {
-        //            chosenPath = Globals.UpdateZipBeta;
-        //        }
-        //        using var s = await CommonlyAccessedInstances.client.GetStreamAsync(chosenPath);
-        //        using var fs = new FileStream("release.zip", FileMode.CreateNew);
-        //        await s.CopyToAsync(fs);
-        //    }
-        //    else
-        //    {
-        //        try
-        //        {
-        //            updatePath = FileAPI.OpenFileDialog(false)[0];
-        //        }
-        //        catch { }
-        //    }
-        //    if(updatePath != "")
-        //    {
-        //        CommandAPI.PerformCMDCommand($"taskkill /f /im CompanionDisplayWinUI.exe & mkdir Update & MOVE * Update/ & cd Update & move CompanionDisplayWinUI.exe.WebView2 ../ & move Config ../ & move \"{updatePath}\" ../release.zip & move setup.exe ../ & cd .. & tar -xf release.zip & del /f /q release.zip & rmdir /s /q Update & CompanionDisplayWinUI.exe");
-        //    }
-        //}
         public static async Task CheckUpdate()
         {
             using HttpClient client = new();

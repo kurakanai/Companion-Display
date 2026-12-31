@@ -9,7 +9,6 @@ using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Web;
-using Windows.Storage;
 
 namespace CompanionDisplayWinUI.API
 {
