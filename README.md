@@ -339,14 +339,6 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
 </li>
 <li>
 <details>
-<summary>Theme</summary>
-<ul>
-  This category allows you to change the color scheme, background, accent color and font used across the interface.
-</ul>
-</details>
-</li>
-<li>
-<details>
 <summary>Privacy</summary>
 <ul>
   This category allows you to erase browsing data and toggle Discord's integration.
