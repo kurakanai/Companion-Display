@@ -27,7 +27,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     Allows you to view and control the current audio sessions across all playback devices.
     <p align="center">
-    <img width="501" height="301" alt="image" src="https://github.com/user-attachments/assets/2c811e36-8881-4383-9324-7c89ae8023cd" />
+      <img width="507" height="310" alt="image" src="https://github.com/user-attachments/assets/d7b50187-5f06-4ec5-9a2e-4cf8cf57ffbb" />
     </p>
   </ul>
   </details>
@@ -38,7 +38,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     Allows you to keep a note as a widget. The note is saved and persists on app restarts.
     <p align="center">
-    <img width="502" height="305" alt="image" src="https://github.com/user-attachments/assets/03b9db2c-8ce4-4c77-8a8c-615c865aaa0f" />
+      <img width="520" height="323" alt="image" src="https://github.com/user-attachments/assets/edd6a0b2-e761-4236-859a-772cdb62ea21" />
     </p>
   </ul>
   </details>
@@ -49,13 +49,13 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     Shows you the current time and date, a calendar when on the right and a customizable quick settings panel on the left.
     <p align="center">
-    <img width="504" height="303" alt="image" src="https://github.com/user-attachments/assets/19bc66d5-e6f4-4350-b811-0e4433fadbc5" />
+      <img width="515" height="306" alt="image" src="https://github.com/user-attachments/assets/3d11489d-8949-49ac-9930-18f4c1156463" />
     </p>
     <p align="center">
-    <img width="501" height="300" alt="image" src="https://github.com/user-attachments/assets/105ad3e2-3366-402a-8d20-c3717e6c0829" />
+      <img width="524" height="315" alt="image" src="https://github.com/user-attachments/assets/520fabb3-86f0-4c14-b256-0810eeeb2085" />
     </p>
     <p align="center">
-    <img width="501" height="304" alt="image" src="https://github.com/user-attachments/assets/c05e17e5-0b25-4b94-9b5c-fb33c228c505" />
+      <img width="514" height="314" alt="image" src="https://github.com/user-attachments/assets/a3171a95-4fdb-4d5b-9aed-50f55becce22" />
     </p>
   </ul>
   </details>
@@ -66,7 +66,8 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     A widget containing a WebView from a specified configurable URL.
     <p align="center">
-    <img width="502" height="303" alt="image" src="https://github.com/user-attachments/assets/26e84e66-5c23-4f79-97ef-0d8e25c69151" />
+      <img width="511" height="309" alt="image" src="https://github.com/user-attachments/assets/d964b558-85e5-492c-9b07-88785e06d989" />
+      <img width="509" height="314" alt="image" src="https://github.com/user-attachments/assets/c0d6a03f-c1e2-4901-9d69-bd8db51adfbb" />
     </p>
   </ul>
   </details>
@@ -77,7 +78,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     Allows you to stack other widgets in a single scrollable widget.
     <p align="center">
-    <img width="502" height="299" alt="image" src="https://github.com/user-attachments/assets/fdd6b18e-5fb4-4359-a1e1-f6e8e238c0df" />
+      <img width="508" height="313" alt="image" src="https://github.com/user-attachments/assets/f8716e07-f312-4512-be26-d6c3ee9cf86c" />
     </p>
   </ul>
   </details>
@@ -88,7 +89,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     A widget with as many shortcuts as you want
     <p align="center">
-    <img width="502" height="301" alt="image" src="https://github.com/user-attachments/assets/7bdb25d3-2130-42cc-bb67-cfe180e048a2" />
+      <img width="506" height="310" alt="image" src="https://github.com/user-attachments/assets/b7a72b35-29b0-4218-9a67-d5cb035ed448" />
     </p>
   </ul>
   </details>
@@ -104,7 +105,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     A widget containing a single photo/GIF or a whole folder of them. Can auto-scroll if enabled.
     <p align="center">
-    <img width="504" height="305" alt="image" src="https://github.com/user-attachments/assets/6ed4e819-dc4e-4058-b86f-9669338f6840" />
+      <img width="519" height="319" alt="image" src="https://github.com/user-attachments/assets/7cecbbac-313d-49a5-91d8-4a316ef790fe" />
     </p>
   </ul>
   </details>
@@ -120,7 +121,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     Monitor all sensors on your PC across components.
     <p align="center">
-    <img width="504" height="304" alt="image" src="https://github.com/user-attachments/assets/6acee876-d3bc-48bc-9edd-fdae8409ce55" />
+      <img width="518" height="309" alt="image" src="https://github.com/user-attachments/assets/deb23517-8782-4744-a88f-0ff683cf93c1" />
     </p>
   </ul>
   </details>
@@ -136,7 +137,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     Allows you to control the brightness of every connected monitor that supports DDC/CI.
     <p align="center">
-    <img width="503" height="304" alt="image" src="https://github.com/user-attachments/assets/fef9791e-bfee-402e-90ac-22858df67c8a" />
+      <img width="526" height="325" alt="image" src="https://github.com/user-attachments/assets/eab05569-e2fb-4bab-8820-d1c6d5695fc8" />
     </p>
   </ul>
   </details>
@@ -147,7 +148,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     A virtual numpad widget using the SendKeys API.
     <p align="center">
-    <img width="500" height="301" alt="image" src="https://github.com/user-attachments/assets/0528adcb-631f-4b84-b84b-0ad552cddd3f" />
+      <img width="505" height="307" alt="image" src="https://github.com/user-attachments/assets/5e5a8b6e-0675-4cc3-8538-22ba9cd9b885" />
     </p>
   </ul>
   </details>
@@ -158,10 +159,10 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     A widget containing media controls for your currently active session. Displays timed lyrics that you can also see on the right.
     <p align="center">
-    <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/b89a714e-5684-45a3-b23e-d1688a8ae655" />
+      <img width="518" height="317" alt="image" src="https://github.com/user-attachments/assets/c9896ae2-b153-4668-9843-23606cae9627" />
     </p>
     <p align="center">
-    <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/701c97ec-5276-4a3b-b4df-837f6cf17c37" />
+      <img width="513" height="321" alt="image" src="https://github.com/user-attachments/assets/715f2a51-75c3-4732-bad7-1b2525750e2d" />
     </p>
   </ul>
   </details>
@@ -172,7 +173,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     A widget containing virtual F13-F24 keys using the SendKeys API with customizable icons.
     <p align="center">
-    <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/ad94f01e-6129-47bb-b1c4-2f2b1fea6f98" />
+      <img width="518" height="309" alt="image" src="https://github.com/user-attachments/assets/6e2ced15-38ec-469c-928c-3fb1ae09e0a7" />
     </p>
   </ul>
   </details>
@@ -204,7 +205,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
 <ul>
   Simulate shortcuts from the main Adobe apps using the SendKeys API.
   <p align="center">
-  <img width="1507" height="603" alt="image" src="https://github.com/user-attachments/assets/c8f5f765-c952-4a90-84b9-40c5c7312535" />
+    <img width="1233" height="765" alt="image" src="https://github.com/user-attachments/assets/81c0b19b-8575-4448-b00c-6aa9dc91113b" />
   </p>
 </ul>
 </details>
@@ -217,7 +218,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     Allows you to select the current scene on OBS. Requires WebSocket connection.
     <p align="center">
-    <img width="504" height="299" alt="image" src="https://github.com/user-attachments/assets/92073efd-83dd-45d0-9bb9-0348b5e5339e" />
+      <img width="503" height="311" alt="image" src="https://github.com/user-attachments/assets/e3fe6027-c192-4d35-b059-482b91587e9a" />
     </p>
   </ul>
   </details>
@@ -228,7 +229,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     Allows you to control OBS Streams, Clips, Replay Buffer & Screenshots and has a mute button which mutes all audio sources on the selected scene.
     <p align="center">
-    <img width="496" height="294" alt="image" src="https://github.com/user-attachments/assets/6d1eeec2-722e-4078-a9a4-51822c67fe98" />
+      <img width="509" height="315" alt="image" src="https://github.com/user-attachments/assets/59e2558f-2d5c-43f2-a2cc-ffa48cc06adb" />
     </p>
   </ul>
   </details>
@@ -239,13 +240,13 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
   <ul>
     Allows you to see OBS' app statistics and stream & recording telemetry.
     <p align="center">
-    <img width="496" height="295" alt="image" src="https://github.com/user-attachments/assets/131af805-8bd3-4db2-9c12-9aa3cc4834b8" />
+      <img width="506" height="319" alt="image" src="https://github.com/user-attachments/assets/312caa84-fcda-4a64-8348-4ddd181cbd07" />
     </p>
     <p align="center">
-    <img width="499" height="293" alt="image" src="https://github.com/user-attachments/assets/e1860644-66d1-4781-ab23-80278abdc8d4" />
+      <img width="510" height="313" alt="image" src="https://github.com/user-attachments/assets/51f55d33-b0e2-4f14-9423-30e5066faf84" />
     </p>
     <p align="center">
-    <img width="500" height="298" alt="image" src="https://github.com/user-attachments/assets/9a4afe4a-3fd9-4421-9f9a-20f05f118056" />
+      <img width="504" height="309" alt="image" src="https://github.com/user-attachments/assets/98dca14b-9ec3-492e-83db-747ad8ca7ed0" />
     </p>
   </ul>
   </details>
@@ -257,13 +258,13 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
 ## Pins
 · Pins allow you to keep selected Widgets on top while letting you scroll unpinned ones at the same time:
 <p align="center">
-<img width="1917" height="1046" alt="image" src="https://github.com/user-attachments/assets/e74f21f2-db82-4023-bea7-cfbdd35fd1fa" />
+  <img width="1279" height="770" alt="image" src="https://github.com/user-attachments/assets/676e05a8-20b8-4df7-8429-3a6a92730a0f" />
 </p>
 
 ## Picture-in-Picture support
 · Companion Display allows you to open Widgets in Picture-in-Picture mode, allowing you to keep the Widget pinned above other apps too like so:
 <p align="center">
-<img width="500" height="299" alt="image" src="https://github.com/user-attachments/assets/9e99bbfa-d28b-47d4-bbbf-6fa69c344b99" />
+  <img width="497" height="300" alt="image" src="https://github.com/user-attachments/assets/b5ddaa63-cde9-4934-a7de-5b35d1156749" />
 </p>
 
 ## Widget Configuration
@@ -272,13 +273,13 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
 ## Lyric Viewer
 · By pressing the pop-out button in the Media Player Widget, you can access a pane with the lyrics of the currently playing song with synced lyrics and autoscroll.
 <p align="center">
-<img width="786" height="444" alt="image" src="https://github.com/user-attachments/assets/f0854aa5-0792-43b5-823e-ea145d088c40" />
+  <img width="783" height="438" alt="image" src="https://github.com/user-attachments/assets/ed75e8d6-dec4-43f3-b086-0175b3f2441a" />
 </p>
 
 ## Browser
 · Companion Display has a built in browser based on WebView2. You can access it by pressing the Browser icon.
 · The Browser also includes Launchpad, a place to bookmark websites that can be edited by right-clicking an empty space while on a new tab.
-![image](https://github.com/user-attachments/assets/9b3e8d6e-d3fe-4b98-86b0-3c824b819151)
+<img width="1279" height="769" alt="image" src="https://github.com/user-attachments/assets/1fed0a8d-95ff-4892-8029-10d98d20c96d" />
 
 ## Music Player
 · The Music Player tab is a WebView instance of your specified music provider easily accessible (Spotify by default).
@@ -292,7 +293,7 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
 # App Configuration
 · To configure Companion Display, press the settings button on the bottom left corner. Here you can find the available settings separated by category.
 <p align="center">
-<img width="1244" height="773" alt="image" src="https://github.com/user-attachments/assets/fa78d5d4-4576-47ad-90b0-c1093abe58f2" />
+  <img width="1279" height="762" alt="image" src="https://github.com/user-attachments/assets/2efefdcf-2cdf-4c1b-b90e-edeca6009a74" />
 </p>
 
 ## Settings Categories
@@ -375,4 +376,4 @@ To add Widgets simply tap the + button and choose a widget. Currently there are 
 ## Reporting bugs
 · To report bugs, it's really useful if you can use the source code and see what line causes a crash using Visual Studio. Most crashes (those that aren't low level) will prompt a recovery window that shows the detected crash. If possible attach the text included (it's selectable).
 
-This readme was last updated on **16/11/2026** and reflects version **26.10**.
+This readme was last updated on **31/12/2026** and reflects version **27.1**.
